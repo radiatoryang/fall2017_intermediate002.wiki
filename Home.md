@@ -3,3 +3,34 @@ Class Slack: https://fall2017intermediate2.slack.com
 - click the "signup" link at the bottom of the page, use your @nyu.edu email address
 - use your preferred first name / last name
 - highly recommended to get the Windows / OSX desktop app: https://slack.com/downloads/
+
+### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
+0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
+1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
+2. in Windows Explorer or OSX Finder, ZIP the entire build subfolder that Unity produces (NOT THE PROJECT FOLDER! the build subfolder should have an index.html file in it)..... on Windows, right-click on folder and select "Send To >> Compressed Folder"... on Mac OSX, right-click on folder and select "Compress Items"
+3. on itch.io, create a new game; select "HTML" format; upload the ZIP file; change dimensions to 1000 x 800; click "Save" at bottom;
+4. on itch.io, click "view page" or browse to your game's actual page; verify it works
+5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
+
+### DEVLOGs
+- click "New Page" button in the upper-right
+- title your wiki page with your name, e.g. "Devlog: Robert"
+- you are expected to update and maintain this devlog every week throughout this class
+
+***
+HOMEWORK GOES BELOW HERE
+***
+
+# WEEK 1 HOMEWORK, due Sept 12
+### download and install Maya 2017 (free student edition) (https://www.autodesk.com/education/free-software/maya) before class on Tuesday
+### complete Intro to Code handouts 2 and 3 ... we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
+### devlog 01: "the door problem", read and write a short response
+### re-create any place in NYC with a door in it (your apartment + door? the Empire State Building door? etc)
+- place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
+- add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
+- make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
+- add custom music (school-appropriate) [video tutorial HERE](https://www.youtube.com/watch?v=OvM5kW8PdGo)
+- import a custom font (www.dafont.com) (http://docs.unity3d.com/Manual/class-Font.html)
+- add a text label (what is this place?) using 3D Text / "Text Mesh"
+- static camera ONLY! no player controllers or input allowed!
+- build out to WebGL, upload to itch.io
