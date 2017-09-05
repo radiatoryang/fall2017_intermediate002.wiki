@@ -12,7 +12,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 4. on itch.io, click "view page" or browse to your game's actual page; verify it works
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 
-### DEVLOGs
+### HOW TO MAKE YOUR DEVLOG PAGE
 - click the green "New Page" button in the upper-right
 - title your new wiki page with your name, e.g. "Devlog: Robert"
 - you are expected to update and maintain this devlog every week throughout this class
