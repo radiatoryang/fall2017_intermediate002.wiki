@@ -25,7 +25,7 @@ HOMEWORK GOES BELOW HERE
 ### PREP: download and install Maya 2017 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
 ### HANDOUT: complete Intro to Code handouts 2 and 3
 we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
-### DEVLOG 01: "the door problem", read and write a short response on your own devlog page
+### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page -- (1) what's the main point of this post? (2) which job sounds the best/worst? (3) did any of the jobs surprise you?
 ### IN UNITY: re-create any place in NYC with a door (your apartment, including the door? the front of the Empire State Building? etc) using 3D primitives 
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
