@@ -13,8 +13,8 @@ Class Slack: https://fall2017intermediate2.slack.com
 5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set your game to "Public" and the copy the URL in your browser's address bar)
 
 ### DEVLOGs
-- click "New Page" button in the upper-right
-- title your wiki page with your name, e.g. "Devlog: Robert"
+- click the green "New Page" button in the upper-right
+- title your new wiki page with your name, e.g. "Devlog: Robert"
 - you are expected to update and maintain this devlog every week throughout this class
 
 ***
@@ -22,9 +22,10 @@ HOMEWORK GOES BELOW HERE
 ***
 
 # WEEK 1 HOMEWORK, due Sept 12
-### download and install Maya 2017 (free student edition) (https://www.autodesk.com/education/free-software/maya) before class on Tuesday
-### complete Intro to Code handouts 2 and 3 ... we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
-### devlog 01: "the door problem", read and write a short response
+### download and install Maya 2017 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
+### complete Intro to Code handouts 2 and 3
+we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
+### devlog 01: "the door problem", read and write a short response on your own devlog page
 ### re-create any place in NYC with a door in it (your apartment + door? the Empire State Building door? etc)
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
