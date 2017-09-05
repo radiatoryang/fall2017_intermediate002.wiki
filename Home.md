@@ -26,7 +26,7 @@ HOMEWORK GOES BELOW HERE
 ### HANDOUT: complete Intro to Code handouts 2 and 3
 - we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
 - you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
-### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:
+### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on [your devlog page](https://github.com/radiatoryang/fall2017_intermediate002/wiki#how-to-make-your-devlog-page) and answer these questions:
 1. what's the main point of this post? 
 2. which job sounds the best/worst? 
 3. did any of the jobs surprise you?
