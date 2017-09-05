@@ -24,7 +24,8 @@ HOMEWORK GOES BELOW HERE
 # WEEK 1 HOMEWORK, due Sept 12
 ### PREP: download and install Maya 2017 [free student edition](https://www.autodesk.com/education/free-software/maya) before class on Tuesday
 ### HANDOUT: complete Intro to Code handouts 2 and 3
-we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
+- we will go over this next week in-class, but it is NOT for a grade... it is to review code + gauge your comfort level with code
+- you can do this with a classmate, but make sure you understand each other's answers, don't just copy responses
 ### DEVLOG 01: read ["the door problem"](http://www.lizengland.com/blog/2014/04/the-door-problem/) and write 100+ words on your devlog page and answer these questions:
 1. what's the main point of this post? 
 2. which job sounds the best/worst? 
