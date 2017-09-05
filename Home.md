@@ -26,7 +26,7 @@ HOMEWORK GOES BELOW HERE
 ### HANDOUT: complete Intro to Code handouts 2 and 3
 we will go over this next week in-class, but it is NOT for a grade, just make sure you complete it to the best of your ability, so we can gauge your comfort level with code
 ### DEVLOG 01: "the door problem", read and write a short response on your own devlog page
-### IN UNITY: re-create any place in NYC with a door in it (your apartment + door? the Empire State Building door? etc)
+### IN UNITY: re-create any place in NYC with a door (your apartment, including the door? the front of the Empire State Building? etc) using 3D primitives 
 - place at least ~150 objects (cubes, cylinders, spheres, etc.) AND/OR spend at least 2-3 hours on building the scene (hint: remember to use Ctrl+D / Cmd+D to Duplicate objects!)
 - add fog (check the bottom of the ["Lighting" tab in Unity](http://docs.unity3d.com/Manual/GlobalIllumination.html) )
 - make a custom skybox [video tutorial HERE](https://www.youtube.com/watch?v=QT-6u6NLaus)
