@@ -1,1 +1,1 @@
-This is Sam Grant's Devlog Page.
+This is Sam Grant's Devlog Page. This is the best Devlog. There are no better Devlogs. Except yours. <3
