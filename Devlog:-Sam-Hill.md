@@ -8,5 +8,5 @@ Liz England tries to explain what exactly game designers, and many of the other 
 2. Which jobs sound the best/worst?
 The combat, systems, monetization, and of course the catchall designer jobs all seem especially interesting to me; even though I would naturally love to be something like the creative director or CEO too. The only jobs that I would say are noticeably worse than the others are: PR, community manager, and customer support.
 
-3.Did any of the jobs surprise you? 
+3. Did any of the jobs surprise you? 
 The two jobs that surprised me would be lighter and release engineer. While it makes sense that it's its own job, I assumed that the lighter's job would fall under the environment artist or level designer's job. To be honest, I just don't even know what exactly a release engineer actually does besides apparently keep realistic deadlines.
