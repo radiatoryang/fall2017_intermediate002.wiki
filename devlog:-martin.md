@@ -1,8 +1,8 @@
-hi guys
+### 🤔 
 
-# ; MONTH ; DAY; YEAR
+NUM : MONTH : DAY: YEAR
 
-01 ; 09 ; 07 ; 17
+01 : 09 : 07 : 17
 # **The Door Problem**
 When someone says that they're a game designer, each person has their own interpretation of what that means. Therefore, the title 'game designer' is pretty much the same as just saying _designer_, and is somewhat generalizing. The Door Problem is a way of explaining exactly what a designer does, specifically a _game_ designer. It's less a concrete thing like graphic design and more an abstract thing like this is a gameplay issue and this is how we should solve it. Additionally, as The Door Problem is not the most interesting of topics, it takes game designers out of that "our job is all fun & games!!" bubble.
 
