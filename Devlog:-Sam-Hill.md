@@ -8,7 +8,7 @@ Liz England tries to explain what exactly game designers, and many of the other 
 
 2. Which jobs sound the best/worst?
 
-The combat, systems, monetization, and of course the catchall designer jobs all seem especially interesting to me; even though I would naturally love to be something like the creative director or CEO too. The only jobs that I would say are noticeably worse than the others are: PR, community manager, and customer support.
+The combat, systems, monetization, and of course the catchall designer jobs all seem especially interesting to me; even though I would naturally love to be something like the creative director or CEO too. The only jobs that are noticeably worse than the others are: PR, community manager, and customer support.
 
 3. Did any of the jobs surprise you?
 
