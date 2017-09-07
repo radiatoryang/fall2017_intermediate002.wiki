@@ -1,1 +1,5 @@
-Oh gosh aren't i the best for doing what is required of me
+Oh gosh aren't i the best for doing what is required of me  
+-----------------------------------------------------------------------------------------------
+Week 1 Homework
+***
+The main point of this post is to let you know I read "The Door Problem", and I understood the words written there. Of all the jobs on the list there are more than one that I like, and when considering best/worst, I also have to consider what I am after in a job. If I want to boss people around and critique their work while not having to get down and dirty myself, then Art Director sounds like the tops. I like organizing schedules and stuff from time to time also, so project manager has its own appeal. But hands down the worst job seems like the Core Engine Programmer. I know one of these guys and boy, what a poor soul. I'm sure he liked it, but so much work,  backtracking, handling every source control problem or coding bug. It seems like a ton, a metric ton of pressure and a whole lot of coding. And the job of community manager kind of surprised me. I didn't know that was a job on its own, I just sort of figured it was a PR/Customer Support person that handled such things.
