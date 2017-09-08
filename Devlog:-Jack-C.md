@@ -5,3 +5,7 @@ The main point of "The Door Problem" blog post is to enlighten people about what
 To me, the best job could be creative director.
 The worst job could be PR.
 None of the jobs surprised me in any capacity.
+
+Door assignment: https://namada.itch.io/assign01-door?secret=C4lXIsjQ8htP0RAEPv3wyYyrqOQ
+(Secret Link)
+Apologies for being very zoomed out; the itchio player is hecka small.
