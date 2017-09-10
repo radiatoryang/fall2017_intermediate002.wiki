@@ -45,4 +45,5 @@ paste links to your WebGL player on itch.io below here!
 ***
 
 - (example) Robert: https://radiatoryang.itch.io/shapeshit
+- Spencer P: https://spencerpilarski.itch.io/homework-1
 
