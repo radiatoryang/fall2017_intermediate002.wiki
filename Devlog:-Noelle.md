@@ -6,3 +6,16 @@ Level Designer Liz England discusses her job in the context of doors in "[The Do
 While all jobs have a significance, some personally interest me more than others (though not all jobs can be adequately explained using this context). Jobs that are most interesting for me include Designer, Animator, Composer, Writer, Level Designer, and CEO.  Less interesting jobs include Monetization Designer, UX / Usability Researcher, and PR. I would like to explore many aspects of game design that I am unfamiliar with this semester. Jobs that I am unfamiliar with include  Combat Designer, Core Engine Programmer, Systems Designer, and AI Programmer.
 
 I didn't know that a person could have the sole job of deciding how to monetize a game. Monetation Designers work with Gameplay Programmers, tweaking gameplay to promote microtransactions and increased spending. But it becomes very easy for a game to fail because of how it tries to make money. We can see examples of this everywhere, especially in moble games.  During the first week of _Pokémon Go_, the game was flourishing despite frequent server connectivity issues. However, in an effort to make money Niantic released a patch after the game's first week: pokéballs from pokéstops became less frequent and the catch rate for all pokémon decreased significantly. Niantic was under the impression that these actions would provoke players to purchase their in-game currency Pokécoins so that they could get more pokéballs. However the attempt backfired and instead deterred many F2P players. The Monetation Designer's choices can make or break a game's success, and it can be a heavy responsibility to handle.
+
+## WEEK 1 HOMEWORK: Desigining with 3D Primitives
+I have experience with 3D design, but I have a poor understanding spatial awareness in game design.  Basically, I'm really bad at defining spaces, creating them, and navigating in them.  I'm also bad with maps: bad at reading them, bad at staring at them, bad at everything involving them.  Despite this, I decided to combine these two poor skills and make Astor Place because I like to suffer and feel confused.  
+
+### Problem 1: Rotations (You Spin me Right Round)
+With certain duplicated objects, I would have trouble with rotation.  Even though both of the above cubes are using the Y coordinate value, the result upon rotating is different. Why is this? Find out on the next episode of DBZ. 
+<br><img src="https://image.ibb.co/mee9gv/suffering2.png" height="240"><br>
+
+### Problem 2: Parent + Child Relationships (Daddy Issues tbh)
+Why does making a game object a child of another sometimes affect the dimensions of the child? An example of this dilema is below.  In this example, "Street Lamp" is an empty game object, created to keep the entire street lamp together; in hindsight that was a bad idea.
+<br><img src="https://image.ibb.co/nx5FMv/suffering3.png" height="340"><br>
+
+That aside, things were fun to try and navigate and organize.  I liked looking at the map for reference as I tried to piece together what I was making.  Even so, I struggled a lot with how to scale the space.  There were probably easier ways to do a lot of things.
