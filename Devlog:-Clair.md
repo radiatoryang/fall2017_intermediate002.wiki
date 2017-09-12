@@ -1,0 +1,5 @@
+The main point of this post appears to be that even a seemingly simple question can have surprisingly complicated answers when looked at from a wider scope. The behavior of doors in games can actually be quite complex when it is analyzed from these various perspectives, but from the view of the player it should be exceedingly simple to understand.
+
+As for my favorite of the roles, pretty much all of the ones ending in programmer seem entertaining enough, though the Core Engine Programmer seems particularly exciting. That said, I would hope to be better than the one mentioned, a limit as low as 1024 doors seems odd, though they are likely talking about an individual scene rather than a complete world.
+
+The only thing that really surprised me about the jobs is the sheer number of them. Looking at any individually, their existence makes sense, but having worked only with small teams a more generalized approach was adopted out of necessity. It makes me wonder what working on a AAA team would be like.
