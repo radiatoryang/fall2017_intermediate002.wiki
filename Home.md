@@ -49,4 +49,5 @@ paste links to your WebGL player on itch.io below here!
 - Jack T: https://jht301.itch.io/door-project?secret=lj7wK9qGxnWyBS9FQI612cTQXMk
 - Allison: https://ahw301.itch.io/the-trump-porta-potty
 - Abby: https://abbya.itch.io/forbiddenplanet?secret=8Vwjl5Sdm8L6UFTA8RJaePvsCNI
+- Jonah: https://gaynor.itch.io/guggenheim
 
