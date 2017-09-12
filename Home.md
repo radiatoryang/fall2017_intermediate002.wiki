@@ -58,3 +58,4 @@ paste links to your WebGL player on itch.io below here!
 - Sam Hill : https://sjtre.itch.io/game-dev-week-1-hw-my-apartment?secret=YUraYSNuyxzv5fHEZAtyvXup2oM
 - Spencer Bernstein: https://spencerer.itch.io/metrograph
 - Keya You: https://keya.itch.io/ctf?secret=fH7v2rK96wp1mObJ7DyCpUlD30
+- Clair: https://rialc.itch.io/kurts-place?secret=gj5AecfI1dPE2OFITN2zb29DsW0
