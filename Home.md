@@ -54,3 +54,4 @@ paste links to your WebGL player on itch.io below here!
 - Martin: https://kariomart.itch.io/taj
 - Noelle: https://ncm301.itch.io/week-1-scene
 - Sam Grant: https://sgg314.itch.io/door-homework-assignment-extended-version
+- Sam Hill : https://sjtre.itch.io/game-dev-week-1-hw-my-apartment?secret=YUraYSNuyxzv5fHEZAtyvXup2oM
