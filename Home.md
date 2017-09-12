@@ -54,7 +54,7 @@ paste links to your WebGL player on itch.io below here!
 - Rachel: https://rg3112.itch.io/the-room
 - Martin: https://kariomart.itch.io/taj
 - Nick: [https://_nick.itch.io/the-met](https://_nick.itch.io/the-met)
-- Noelle: https://ncm301.itch.io/week-1-scene
+- Noelle: https://ncm301.itch.io/week-1-scene?secret=6j977oaju0Zr38o21UKz0sWSPzc
 - Sam Grant: https://sgg314.itch.io/door-homework-assignment-extended-version
 - Sam Hill : https://sjtre.itch.io/game-dev-week-1-hw-my-apartment?secret=YUraYSNuyxzv5fHEZAtyvXup2oM
 - Spencer Bernstein: https://spencerer.itch.io/metrograph
