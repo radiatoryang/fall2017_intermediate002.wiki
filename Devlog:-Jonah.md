@@ -1,1 +1,7 @@
+Week 2:
+Platform studies is the study of the relationship between hardware and software design, looking at how the computing systems effect the creative works built upon them. In 10PRINT, the number 10 simply indicates which line the code is on. At the end of the code, the computer is told to return to line 10, which is simply the beginning of this line, creating a loop where this line of code is ran over and over again until the user presses STOP or manually shuts off the computer. The 1 in RND(1) takes a random float between 0 and 1, which is then added to 205.5, printing either ASCII character 205 or 206 after the resulting number is converted to an int.
+
+
+
+Week 1:
 The main point of this post is to communicate in a clear and demonstrable way how even the mundane aspects of games are made. It also boils down the complexities of each job within a large games company into an easily digestible summary. For me, Creative Director, Designer, and Level Designer sound the most appealing, and from what I’ve heard QA Testing is like having a hangnail on all of your fingers, so I’d like to steer clear of that. I wasn’t really surprised about what the roles did, but I was surprised about the existence of some of them. I had always assumed that Network, Release, Core Engine, and Tools Programmers were all lumped into one job, as they were all related and didn’t seem like the largest of undertakings. Similarly, I had assumed that the Systems Designer job was lumped into Designer and Monetization Designer was just a part of the Producer’s job.
