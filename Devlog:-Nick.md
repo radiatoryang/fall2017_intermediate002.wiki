@@ -1,5 +1,8 @@
 This is Nick's devlog, where you can learn about all the cool stuff he's working on and throw some compliments, suggestions or critiques his way. 
-
+\n
+\n
+\n
+\n
 
 
 
