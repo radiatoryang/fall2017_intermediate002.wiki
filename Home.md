@@ -94,6 +94,7 @@ martin: [colors](https://kariomart.itch.io/colors)
 Rachel: https://rg3112.itch.io/cool-treasure-gam
 Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
 Abby: https://abbya.itch.io/find-the-signal?secret=FLeCI2DFg5g0dKTTQ4pi6eEuKjo (If you can't read it that's fine, I purposely used an annoying font.)
+Allison: - Allison: https://ahw301.itch.io/dog-maze-search
 
 
 ***
@@ -137,4 +138,3 @@ paste links to your WebGL player on itch.io below here!
 - Spencer Bernstein: https://spencerer.itch.io/metrograph
 - Keya You: https://keya.itch.io/ctf?secret=fH7v2rK96wp1mObJ7DyCpUlD30
 - Clair: https://rialc.itch.io/kurts-place?secret=gj5AecfI1dPE2OFITN2zb29DsW0
-- Allison: https://ahw301.itch.io/dog-maze-search
