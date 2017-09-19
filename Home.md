@@ -96,6 +96,8 @@ Jack T: https://jht301.itch.io/treasure-hunt?secret=njDmKxHnnwKyEhDFp2CsQrUzAxE
 
 martin: [colors](https://kariomart.itch.io/colors)
 
+Nick: https://_nick.itch.io/treasure-hunt
+
 Noelle: https://ncm301.itch.io/mushroom-game?secret=tA2AUDb1S4hiu9QTzyfI2sVoBE
 
 Rachel: https://rg3112.itch.io/cool-treasure-gam
