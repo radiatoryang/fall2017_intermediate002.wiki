@@ -11,4 +11,4 @@ The Door Problem definitely has a clear main point: To illustrate the nebulous t
 HW: 9/12
 1) Platform studies is pretty self explanatory: It is the study of the platform and technology a piece of code runs on. The introduction specifically lists hardware systems, operating systems, and virtual machines. Essentially, this means it's the study of physical computers code is computed by.
 2) The number 10 designates a line number in a set of code, plain and simple. Saying "GOTO 10" tells the code to double back to the line designated this number.
-3) The number one forces a typically random number generator to produce a specific result, 0.185564016.
+3) The number one forces a typically random number generator to produce a specific result, 0.185564016. It turns this into a pseudorandom number generator.
