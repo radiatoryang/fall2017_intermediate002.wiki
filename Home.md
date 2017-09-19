@@ -97,7 +97,7 @@ Rachel: https://rg3112.itch.io/cool-treasure-gam
 Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
 Abby: https://abbya.itch.io/find-the-signal?secret=FLeCI2DFg5g0dKTTQ4pi6eEuKjo (If you can't read it that's fine, I purposely used an annoying font.)
 Allison: - Allison: https://ahw301.itch.io/dog-maze-search
-Sam G (I had problems with this, will ask in class): https://sgg314.itch.io/treasure-hunt-find-the-game3
+Sam G: https://sgg314.itch.io/true-find-the-game
 
 
 ***
