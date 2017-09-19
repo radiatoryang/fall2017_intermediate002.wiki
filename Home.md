@@ -89,15 +89,25 @@ when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2
 add links to your treasure hunt WebGL players below here
 ***
 Jack C: https://namada.itch.io/assign02-treasures?secret=3htQ7jpM1HphoPht9phmPmA9tFQ
+
 Jack G: [https://jg4656.itch.io/burglar-maze](https://jg4656.itch.io/burglar-maze)
+
 Jack T: https://jht301.itch.io/treasure-hunt?secret=njDmKxHnnwKyEhDFp2CsQrUzAxE
+
 martin: [colors](https://kariomart.itch.io/colors)
+
 Noelle: https://ncm301.itch.io/mushroom-game?secret=tA2AUDb1S4hiu9QTzyfI2sVoBE
+
 Rachel: https://rg3112.itch.io/cool-treasure-gam
+
 Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
+
 Abby: https://abbya.itch.io/find-the-signal?secret=FLeCI2DFg5g0dKTTQ4pi6eEuKjo (If you can't read it that's fine, I purposely used an annoying font.)
+
 Allison: - Allison: https://ahw301.itch.io/dog-maze-search
+
 Sam G: https://sgg314.itch.io/true-find-the-game
+
 Jonah: https://gaynor.itch.io/national-treasure
 
 
