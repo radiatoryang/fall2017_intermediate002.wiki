@@ -88,6 +88,7 @@ when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2
 ***
 add links to your treasure hunt WebGL players below here
 ***
+Jack C: https://namada.itch.io/assign02-treasures?secret=3htQ7jpM1HphoPht9phmPmA9tFQ
 Jack G: [https://jg4656.itch.io/burglar-maze](https://jg4656.itch.io/burglar-maze)
 Jack T: https://jht301.itch.io/treasure-hunt?secret=njDmKxHnnwKyEhDFp2CsQrUzAxE
 martin: [colors](https://kariomart.itch.io/colors)
@@ -125,7 +126,7 @@ paste links to your WebGL player on itch.io below here!
 
 - (example) Robert: https://radiatoryang.itch.io/shapeshit
 - Spencer P: https://spencerpilarski.itch.io/homework-1
-- Jack C: https://namada.itch.io/assign02-treasures?secret=3htQ7jpM1HphoPht9phmPmA9tFQ
+- Jack C: https://namada.itch.io/assign01-door?secret=C4lXIsjQ8htP0RAEPv3wyYyrqOQ
 - Jack T: https://jht301.itch.io/door-project?secret=lj7wK9qGxnWyBS9FQI612cTQXMk
 - Allison: https://ahw301.itch.io/the-trump-porta-potty
 - Abby: https://abbya.itch.io/forbiddenplanet?secret=8Vwjl5Sdm8L6UFTA8RJaePvsCNI
