@@ -92,7 +92,7 @@ Jack G: [https://jg4656.itch.io/burglar-maze](https://jg4656.itch.io/burglar-maz
 Jack T: https://jht301.itch.io/treasure-hunt?secret=njDmKxHnnwKyEhDFp2CsQrUzAxE
 martin: [colors](https://kariomart.itch.io/colors)
 Rachel: https://rg3112.itch.io/cool-treasure-gam
-
+Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
 
 
 ***
