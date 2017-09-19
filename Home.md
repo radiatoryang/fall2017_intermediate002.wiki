@@ -100,9 +100,7 @@ Nick: [https://_nick.itch.io/treasure-hunt](https://_nick.itch.io/treasure-hunt)
 
 Noelle: https://ncm301.itch.io/mushroom-game?secret=tA2AUDb1S4hiu9QTzyfI2sVoBE
 
-Rachel: https://rg3112.itch.io/cool-treasure-gam
-
-
+Rachel: https://rg3112.itch.io/cool-treasure-gam (zoom out a few times!)
 
 Abby: https://abbya.itch.io/find-the-signal?secret=FLeCI2DFg5g0dKTTQ4pi6eEuKjo (If you can't read it that's fine, I purposely used an annoying font.)
 
