@@ -88,8 +88,7 @@ when you are done prototyping with cubes/spheres, do an "art pass" and spend 1-2
 ***
 add links to your treasure hunt WebGL players below here
 ***
-
-
+Jack G: [https://jg4656.itch.io/burglar-maze](https://jg4656.itch.io/burglar-maze)
 
 
 
