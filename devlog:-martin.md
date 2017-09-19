@@ -1,6 +1,22 @@
 ### 🤔 
 
 NUM : MONTH : DAY: YEAR
+******************************************************************************************************************
+02 : 09 : 19 : 17
+# **10 PRINT**
+> While software studies can include the consideration and reading of code, it generally emphasizes the investigation of processes, focusing on function, form, and cultural context at a higher level of abstraction than any particular code. Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating system, virtual machines) on which code runs. Taking the design of platforms into  
+platforms, and how this specificity influences creative production across all code and software for a particular system.> 
+
+(1) Basically, platform studies is a more concrete exploration of the spaces code exists in. Ian Bogost has an entire book about it, which goes over the relationship between hardware (platform studies) and software (software studies) and how it informs what we make with code.
+
+(2) The 10 is just denoting the line number, using 10 instead of 1 because it leaves space for lines to be put in between later on. 
+
+(3) The 1 in RND(1) denotes whether the random function should use the current seed or not. If the argument is a positive number, like in this case, it produces a number with the current seed. Based on this seed, any Commodore64 will generate the same random number regardless of time and other circumstances. 
+
+
+
+
+******************************************************************************************************************
 
 01 : 09 : 07 : 17
 # **The Door Problem**
