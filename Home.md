@@ -137,3 +137,4 @@ paste links to your WebGL player on itch.io below here!
 - Spencer Bernstein: https://spencerer.itch.io/metrograph
 - Keya You: https://keya.itch.io/ctf?secret=fH7v2rK96wp1mObJ7DyCpUlD30
 - Clair: https://rialc.itch.io/kurts-place?secret=gj5AecfI1dPE2OFITN2zb29DsW0
+- Allison: https://ahw301.itch.io/dog-maze-search
