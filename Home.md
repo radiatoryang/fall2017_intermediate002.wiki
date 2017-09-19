@@ -93,6 +93,7 @@ Jack T: https://jht301.itch.io/treasure-hunt?secret=njDmKxHnnwKyEhDFp2CsQrUzAxE
 martin: [colors](https://kariomart.itch.io/colors)
 Rachel: https://rg3112.itch.io/cool-treasure-gam
 Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
+Abby: https://abbya.itch.io/find-the-signal?secret=FLeCI2DFg5g0dKTTQ4pi6eEuKjo (If you can't read it that's fine, I purposely used an annoying font.)
 
 
 ***
