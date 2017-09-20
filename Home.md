@@ -113,6 +113,8 @@ Jonah: https://gaynor.itch.io/national-treasure
 Clair: https://rialc.itch.io/random-maze-gen?secret=sTT4hcsMBAKl29jNJGxI5BK0MY
 
 Spencer: https://spencerpilarski.itch.io/week-2-homework-pirates
+
+Spencer B: https://spencerer.itch.io/g-spot?secret=Xwxk0cm8IqfKWFnUVu0tqtBEbc
 ***
 
 # WEEK 1 HOMEWORK, due Sept 12
