@@ -14,7 +14,14 @@ The combat, systems, monetization, and of course the catchall designer jobs all 
 
 The two jobs that surprised me would be lighter and release engineer. While it makes sense that it's its own job, I assumed that the lighter's job would fall under the environment artist or level designer's job. To be honest, I just don't even know what exactly a release engineer actually does besides apparently keep realistic deadlines.
 
-Week 2:
+Week 2: 10PRINT ch. 10 "Introduction"
+
+1. What the heck is "platform studies"?
+
+2. In the 10PRINT code, what does the "10" do?
+
+3. In the 10PRINT code, what does the "1" in "RND(1)" do?
+
 
 Week 3: 10PRINT ch. 25 "Ports"
 
