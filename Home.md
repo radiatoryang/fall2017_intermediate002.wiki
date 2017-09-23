@@ -34,6 +34,9 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to your WebGL player + GitHub repo below!
 ***
+Jack C - https://namada.itch.io/assign03-balls?secret=zdMbgDTeNzkoDPXuIlId35SEQg
+https://github.com/4m4nd4/Week-3-Physics
+
 
 
 
