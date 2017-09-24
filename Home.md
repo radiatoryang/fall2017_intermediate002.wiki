@@ -37,6 +37,9 @@ add links to your WebGL player + GitHub repo below!
 Jack C - https://namada.itch.io/assign03-balls?secret=zdMbgDTeNzkoDPXuIlId35SEQg
 https://github.com/4m4nd4/Week-3-Physics
 
+Spencer P - https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
+https://github.com/expomonkey/Game-Dev-Homework
+
 
 
 
