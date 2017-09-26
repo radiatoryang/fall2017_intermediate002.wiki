@@ -26,14 +26,7 @@ It is the typical starting line number in BASIC.
 
 3. In the 10PRINT code, what does the "1" in "RND(1)" do?
 
-When RND is given any positive value (such as this 1) as an argument, it produces
-a number using the current seed. This means that when RND(1) is
-invoked immediately after startup, or before any other invocation of RND, it
-will always produce the same result: 0.185564016. The next invocation will
-also be the same, no matter which Commodore 64 is used or at what time,
-and the next will be the same, too. Since the sequence is deterministic, the
-pattern produced by the 10 PRINT program, when run before any other
-invocation of RND, is a complex-looking one that is always the same.
+The "1" is used to produce the same numbering using the current seed, no matter what Commodore 64 is running the program.
 
 Week 3: 10PRINT ch. 25 "Ports"
 
