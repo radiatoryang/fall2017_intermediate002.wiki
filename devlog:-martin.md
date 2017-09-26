@@ -4,6 +4,20 @@ NUM : MONTH : DAY: YEAR
 ******************************************************************************************************************
 02 : 09 : 19 : 17
 # **10 PRINT**
+_what is a "port" in game development, and what makes a "good port"?_
+
+A port is just when a program is compiled for another platform, like how Halo started as an xbox game but eventually made its way to PC. Or vice-versa, not sure.
+
+_which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?_
+_look at this list of esoteric programming languages... which is most interesting to you, and why?_
+
+The port to Apple II was pretty frustrating. Something just as simple as the way slashes work throws the entire program off, causing a need for a workaround. However, I found it pretty interesting that you need to delve into stuff like how a character works (in the Apple II's case, the slash) to figure out how to port it properly.
+
+Pikachu was my favorite, cause of course that exists, why wouldn't it?
+
+
+
+
 > While software studies can include the consideration and reading of code, it generally emphasizes the investigation of processes, focusing on function, form, and cultural context at a higher level of abstraction than any particular code. Platform studies conversely focuses on the lower computational levels, the platforms (hardware system, operating system, virtual machines) on which code runs. Taking the design of platforms into  
 platforms, and how this specificity influences creative production across all code and software for a particular system.> 
 
