@@ -47,6 +47,9 @@ Keya - https://keya.itch.io/stars?secret=9Ts3PAjO1Y6suKrn074ugkCt3XI
 
 Allison - https://ahw301.itch.io/rube-goldberg-babyyyyy
            https://github.com/6AWesome16/RubeGoldberg
+
+Sam G: https://sgg314.itch.io/rube-goldberg-assignment
+       https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 ***
 ***
 
