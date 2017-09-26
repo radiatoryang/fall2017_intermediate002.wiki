@@ -12,3 +12,8 @@ HW: 9/12
 1) Platform studies is pretty self explanatory: It is the study of the platform and technology a piece of code runs on. The introduction specifically lists hardware systems, operating systems, and virtual machines. Essentially, this means it's the study of physical computers code is computed by.
 2) The number 10 designates a line number in a set of code, plain and simple. Saying "GOTO 10" tells the code to double back to the line designated this number.
 3) The number one forces a typically random number generator to produce a specific result, 0.185564016. It turns this into a pseudorandom number generator.
+
+***
+1) Porting is the act of adapting a program or software from one operating system to another. A good port, while a little subjective, should represent the original properly while possibly improving on its code somehow.
+2) Personally, I enjoy the unicode perl the most, simply because the outcome is so pretty.
+3) Of course, Pikachu has to be my favorite from the list. Just the thought of having made a coding language for a nonexistent race of creatures, specifically pikachus, sounds so hilarious to me.
