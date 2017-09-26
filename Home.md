@@ -58,7 +58,7 @@ https://github.com/JonahGaynor/IntermediateDeveWeek3
 
 Keya - https://keya.itch.io/stars?secret=9Ts3PAjO1Y6suKrn074ugkCt3XI
 
-martin: https://kariomart.itch.io/rubego?secret=SyaU1TUx6VtwHmOvgTtF4IAVYk
+martin: https://kariomart.itch.io/rubego
 
 [Nick](https://_nick.itch.io/rube-goldberg)
 
