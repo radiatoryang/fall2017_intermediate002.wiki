@@ -34,6 +34,9 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to your WebGL player + GitHub repo below!
 ***
+Jack T - https://jht301.itch.io/rube-goldberg-machine?secret=WgcS9PcfZTKNwVLkZAugnNpM2qI
+https://github.com/jht301/Rube-Goldberg
+
 Jack C - https://namada.itch.io/assign03-balls?secret=zdMbgDTeNzkoDPXuIlId35SEQg
 https://github.com/4m4nd4/Week-3-Physics
 
