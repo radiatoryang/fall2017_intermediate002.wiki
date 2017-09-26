@@ -57,8 +57,12 @@ Sam G: https://sgg314.itch.io/rube-goldberg-assignment
 Abby: https://abbya.itch.io/rube-goldberg-machine?secret=bkuGYzD1Yy3DNHXpSIQIjV6iTUk
 https://github.com/Abby3456/Test
 
+Rachel: https://rg3112.itch.io/rubert
+https://github.com/koloquials/week3-rube-goldberg
+
 Clair: https://rialc.itch.io/rube-goldberg-machine?secret=T2nnLDR5XW12T0OwmJUIDNoLBs
       https://github.com/Rialc/RubeGoldbergMachineFinal
+
 Jonah: https://gaynor.itch.io/rube-goldberg
 https://github.com/JonahGaynor/IntermediateDeveWeek3
 
