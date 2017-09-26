@@ -1,4 +1,4 @@
-devlog 01: read "the door problem" and write 100+ words on your devlog page and answer these questions:
+DEVLOG 01: read "the door problem" and write 100+ words on your devlog page and answer these questions:
 
 The main point of "The Door Problem" blog post is to enlighten people about what the job position Game Designer actually means to the development of games as a whole. The first half of the post attempt to do this by explaining how a Game Designer would think about doors and how they work in any given game, while the second half explains how other positions would approach doors. The concept of a door is used to offset the general idea that video games are all about high action sequences, because doors are fairly mundane objects. The post is also written in a way so as to be humorous to other people who work in games.
 
@@ -7,8 +7,14 @@ The worst job could be PR.
 None of the jobs surprised me in any capacity.
 
 
-devlog 02: read 10PRINT ch. 10 "Introduction"
+DEVLOG 02: read 10PRINT ch. 10 "Introduction"
 
-1. Platform studies are detailed analyses of the platforms on which code (which is a separate area of study) runs. This includes operating systems as well as hardware or digital machines such as emulators. Platform studies are done in order to divine the computational concepts of specific platforms so as to see how they might have influenced the creation of programs for that system. Platform studies can also be extrapolated to see how production of modern programs could be influenced by older, obsolete platforms.
-2. The first "10" in the 10PRINT line is a typed line number written in the BASIC computer language. 10PRINT starts on line 10 both because it was commonplace to write lines in increments of 10 (in order to be able to go in and add more lines in-between later on), and because BASIC requires written line numbers.
-3. The "1" in RND(1) is simply a seed number for the RND function. 10PRINT will run the same way every time because it is using seed "1".
+Platform studies are detailed analyses of the platforms on which code (which is a separate area of study) runs. This includes operating systems as well as hardware or digital machines such as emulators. Platform studies are done in order to divine the computational concepts of specific platforms so as to see how they might have influenced the creation of programs for that system. Platform studies can also be extrapolated to see how production of modern programs could be influenced by older, obsolete platforms.
+The first "10" in the 10PRINT line is a typed line number written in the BASIC computer language. 10PRINT starts on line 10 both because it was commonplace to write lines in increments of 10 (in order to be able to go in and add more lines in-between later on), and because BASIC requires written line numbers.
+The "1" in RND(1) is simply a seed number for the RND function. 10PRINT will run the same way every time because it is using seed "1".
+
+DEVLOG 03: read 10PRINT ch. 25 "Ports" and respond
+
+In game development, a "port" is a conversion of a game from one platform/scripting langauge/engine to another, while trying to keep the copied game as similar to the original as possible. Different control inputs and interfaces notwithstanding, "good" ports are those that are virtually indistinguishable from their original versions. Rarely, depending on the circumstances, a port may end up running better (performance-wise) than expected or have different or new options or features than the original. Ports that have new/more things and run better than their original versions may be considered "the best" ports.
+The best 10PRINT port from chapter 25 of 10PRINT in my opinion is the Apple II port, if only for the neat white on black style. The font is also very angular and crisp. Even though the edges of the lines do not touch, the output seems like something that might be on a computer screen in a movie from the 80's about space, and that's always nice. The code itself is also very very similar to the original, which is probably why it is the first example in the book.
+My favorite esoteric programming language from that wikipedia page is Malbolge, because it's so funny. I really like how there has been one program written in Malbolge and it wasn't even done by human hands. I imagine it is the operating system of the UAC terminals in DOOM.
