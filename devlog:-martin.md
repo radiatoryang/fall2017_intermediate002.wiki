@@ -11,7 +11,7 @@ A port is just when a program is compiled for another platform, like how Halo st
 _which of the 10PRINT ports do you like or dislike the most? what does the book say about it? do you agree?_
 _look at this list of esoteric programming languages... which is most interesting to you, and why?_
 
-The port to Apple II was pretty frustrating. Something just as simple as the way slashes work throws the entire program off, causing a need for a workaround. However, I found it pretty interesting that you need to delve into stuff like how a character works (in the Apple II's case, the slash) to figure out how to port it properly.
+The port to Apple II was pretty frustrating. The TRS-80 looked even worse, though. The Unicode Perl one looks really cool, mostly cause the slashes line up and stuff, making cool shapes. 
 
 Pikachu was my favorite, cause of course that exists, why wouldn't it?
 
