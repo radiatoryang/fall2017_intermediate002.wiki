@@ -40,7 +40,8 @@ https://github.com/4m4nd4/Week-3-Physics
 Spencer P - https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
 https://github.com/expomonkey/Game-Dev-Homework
 
-
+Jack G - https://jg4656.itch.io/creepy-christmas-of-my-despair-
+https://github.com/CreativeCauldron/CreepyChristmasOfMyDespairRubeGoldbergMachine
 
 
 
