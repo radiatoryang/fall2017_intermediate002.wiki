@@ -8,3 +8,7 @@ The primary point of The Door Problem is to comically illustrate the duties of e
 DEVLOG 02: 10PRINT
 
 Platform studies is the analysis of how the systems and platforms that run code operate, as well as how they have evolved and in what ways they have grown obsolete over time. The '10' in 10PRINT is the line number on which is is typed, as it was common practice to write lines in increments of ten to more easily add more lines of code after. The '1' on RND(1) is a seed, so no matter the circumstances under which RND(1) is run, it will return the same random number.
+
+DEVLOG 03: PORTS
+
+A 'port' of a game is a conversion or translation of it from one platform to another.  This applies to both the physical console, as well as the differing scripting languages of these systems. Thus, a good port is one that runs efficiently on this new system, both in terms of computation, as well as adapting to any new physical changes between platforms. The Unicode Perl port of 10 PRINT is the most aesthetically pleasing in my opinion, and continues to read as the beloved pattern even from a distance, I also appreciate how it makes the best use of unicode characters to achieve this. My favorite esoteric programming language would have to be Piet, most because it transcends the concept of written language at that point to simply become a pixellated piece of modern art. I think that in of itself is art.
