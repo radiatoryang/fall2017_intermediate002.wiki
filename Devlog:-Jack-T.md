@@ -5,3 +5,8 @@ DEVLOG 01: "the door problem":
 DEVLOG 02: read 10PRINT ch. 10 "Introduction"
 
 platform studies is the study of how the platform itself responds to code and how to make the most out of it. the number 10 is an indication of the line number. it is later used as a reference to call back to the beginning of the line so that it can loop around endlessly. The 1 in RND(1) tells the program to go to the set number held in RND at position 1. since it isn't really random this number will always be the same unless RND was already called. 
+
+
+DEVLOG 03: 
+ 
+A port in game development is when you take a game in its natural language that was intended for a specific system and convert it's scripting over to a new language in order that it be compatible with it. A good port needs to be more than just a direct translation of the code. When transferring over there may be certain things that need to be re-analyzed because they were special cases for the old system that are either irrelevant on the new one or just don't work. The  Unicode Perl port of 10code I thought looked the nicest even though the characters overlap. It's better than having it not connect at all. Pikachu is definitely the most interesting of the languages. It's just so completely pointless to use but I'm sure the person who made it is very happy with themselves.
