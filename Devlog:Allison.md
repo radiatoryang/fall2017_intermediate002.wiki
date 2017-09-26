@@ -17,5 +17,5 @@ My favorite port is the Unicode PERL port. The book says it runs similar to the 
 {binmode STDOUT,"utf8";print chr(9585.5+rand);redo}
 but it uses the PETSCII code and runs slightly slower. This port connects the lines into a clearer maze. And since the book says that this port "does a great deal to enhance the appearance of the output" and I'd have to say I agree.
 
-PETSCII I guess, just because it has the word pet in it. My opinion on coding languages is pretty indifferent regardless.
+It's not on the list but my favorite esoteric coding language is Chicken. All it is is the word chicken over and over and over again.
 -------------------------------------------------------------------------------------------------
