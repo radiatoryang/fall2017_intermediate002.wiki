@@ -60,7 +60,7 @@ Keya - https://keya.itch.io/stars?secret=9Ts3PAjO1Y6suKrn074ugkCt3XI
 
 martin: https://kariomart.itch.io/rubego?secret=SyaU1TUx6VtwHmOvgTtF4IAVYk
 
-[Nick](_nick.itch.io/rube-goldberg)
+[Nick](https://_nick.itch.io/rube-goldberg)
 
 Noelle: https://ncm301.itch.io/rube-goldberg?secret=LA81JZwUff9Qvh4nwbqj35pnnng
 https://github.com/Noelledino/IntermediateDevRubeGoldberg
