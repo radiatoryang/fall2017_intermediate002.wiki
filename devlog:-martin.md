@@ -13,7 +13,7 @@ _look at this list of esoteric programming languages... which is most interestin
 
 The port to Apple II was pretty frustrating. The TRS-80 looked even worse, though. The Unicode Perl one looks really cool, mostly cause the slashes line up and stuff, making cool shapes. 
 
-Pikachu was my favorite, cause of course that exists, why wouldn't it?
+Pikachu was my favorite, because of course it exists, why am I even surprised?
 
 
 
