@@ -7,3 +7,15 @@ The main point of this post is to let you know I read "The Door Problem", and I 
 Week 2 Homework
 ***
 Platform studies focus on the hardware, operating systems, and virtual machines on which code runs. In the 10PRINT code, the 10 is the line number. The line is called back at the end of the line with GOTO10 and repeats until it's stopped. The 1 in the code, in the RND function creates the pattern when the code is run. It picks a random number between 0 and 1, that is added to 205.5. If .5 or more is added, the number is rounded up to 206, and a different symbol (/ or \) is printed than if less were added.
+-------------------------------------------------------------------------------------------------
+Week 3 Homework
+***
+
+A port is an adaptation of a program from one hardware system to another. A good port is an accurate adaptation that captures the original qualities of the code as well as the output, in which qualities not prominent in the original are revealed.
+
+My favorite port is the Unicode PERL port. The book says it runs similar to the original in its code, 
+{binmode STDOUT,"utf8";print chr(9585.5+rand);redo}
+but it uses the PETSCII code and runs slightly slower. This port connects the lines into a clearer maze. And since the book says that this port "does a great deal to enhance the appearance of the output" and I'd have to say I agree.
+
+PETSCII I guess, just because it has the word pet in it. My opinion on coding languages is pretty indifferent regardless.
+-------------------------------------------------------------------------------------------------
