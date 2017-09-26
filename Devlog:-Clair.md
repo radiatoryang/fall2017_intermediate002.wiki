@@ -1,3 +1,7 @@
+# Homework 3
+
+A port is an adaption of a piece of software from one platform to another. Creating these is critical, as it allows the largest number of people to make use of your program or game. My favorite of the 10PRINT ports is far and away the Unicode Perl adaption, simply because it seems the most maze like to me, whereas the other adaptions make the walls hard to visualize. The book agrees, saying this version enhances the appearance of the output. I love a bunch of the esoteric languages, two of my favorites being COW and Pikachu, as though the code is almost unreadable, it looks hilarious.
+
 # Homework 2
 
 Platform Studies analyzes code at a low level, paying attention primarily to the platform the code is for, in terms of hardware, operating system, etc.
