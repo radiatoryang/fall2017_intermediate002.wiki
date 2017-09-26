@@ -1,5 +1,9 @@
 # Devlog for Intermediate Game Development
 This is the devlog for **Noelle Mazurek** for Intermediate Game Development, Fall 2017, section 02.  This log will be filled with the homework for class each week. Most of the time this will be updated regularly.  Other times it wont, but I'll try not to forget about it.
+
+## WEEK 3 HOMEWORK: 10PRINT
+A port is how we adapt projects from one medium to another.  A good port benefits or enhances the project via the medium.  
+
 ## WEEK 2 HOMEWORK: 10PRINT
 Platform studies refers to the hardware systems that code runs on. The 10 in the 10PRINT code refers to the fact that the only line in this program is line 10.  People would write code by lines of 10, so 10, 20, and 30 (and so on). When the code was finished, it would return to line 10 and repeat itself. The code will then continue to run until manually stopped or paused. Last, RND(1) makes it so that the pattern that forms from the 10PRINT code always forms before any other RND innvocation. No matter what Commodore 64 is being used, the result will be the same.  This also allows the code to be easily multiplied and scaled as needed.
 
