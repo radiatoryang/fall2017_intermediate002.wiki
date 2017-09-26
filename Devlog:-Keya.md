@@ -1,7 +1,7 @@
-### HW3
-1. Ports are translations
-2. I like the Apple II port.
-3. Whitespace.
+### HW 3
+1. A port is an adaption of a software from one hardware to another. A good port must stay faithful to the original, without the 'translator' trying to change/improve too much upon the original.
+2. I like the Apple II port. Apple II and the Commodore 64 were both written by Microsoft and based in 6052 BASIC which means it should have been fairly straightforward for 10PRINT to be ported over to the Apple II. The forward and backward slashes have one pixel of space between each other and I think it looks really aesthetically pleasing this way.
+3. Whitespace: it sounds like the most infuriating piece of code to read and edit. I have no idea how anyone would go about editing a mistake in this code, or even read it. It seems the most appealing because of how annoyingly frustrating in must be. The payoff when you do anything successfully with this language must feel great.
 
 ### HW 1
 1. The main point of this post is to illustrate how something as simple sounding as "doors" actually requires an entire team of people working together to create together. It also clearly explains the different roles that play a part in the creation and implementation of doors in order to provide clarity to the nebulous term "game designer".
