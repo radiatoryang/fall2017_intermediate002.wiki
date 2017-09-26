@@ -52,7 +52,7 @@ Allison - https://ahw301.itch.io/rube-goldberg-babyyyyy
            https://github.com/6AWesome16/RubeGoldberg
 
 Sam G: https://sgg314.itch.io/rube-goldberg-assignment
-https://github.com/sgg314/Rubegoldberg.git
+https://github.com/sgg314/Rubegoldberg
 
 Noelle: https://ncm301.itch.io/rube-goldberg?secret=LA81JZwUff9Qvh4nwbqj35pnnng
 
