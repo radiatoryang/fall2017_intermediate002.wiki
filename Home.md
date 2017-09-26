@@ -146,6 +146,8 @@ Allison: https://ahw301.itch.io/dog-maze-search
 
 Sam G: https://sgg314.itch.io/true-find-the-game
 
+Sam Hill: https://sjtre.itch.io/game-dev-week-2-hw-?secret=Z7uIFBQcuvSivsspSH8OLaVAF2w
+
 Jonah: https://gaynor.itch.io/national-treasure
 
 Clair: https://rialc.itch.io/random-maze-gen?secret=sTT4hcsMBAKl29jNJGxI5BK0MY
