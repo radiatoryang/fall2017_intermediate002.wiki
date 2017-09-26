@@ -34,42 +34,45 @@ HOMEWORK GOES BELOW HERE
 ***
 add links to your WebGL player + GitHub repo below!
 ***
-Jack T - https://jht301.itch.io/rube-goldberg-machine?secret=WgcS9PcfZTKNwVLkZAugnNpM2qI
-https://github.com/jht301/Rube-Goldberg
-
-Jack C - https://namada.itch.io/assign03-balls?secret=zdMbgDTeNzkoDPXuIlId35SEQg
-https://github.com/4m4nd4/Week-3-Physics
-
-Spencer P - https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
-https://github.com/expomonkey/Game-Dev-Homework
-
-Jack G - https://jg4656.itch.io/creepy-christmas-of-my-despair-
-https://github.com/CreativeCauldron/CreepyChristmasOfMyDespairRubeGoldbergMachine
-
-Keya - https://keya.itch.io/stars?secret=9Ts3PAjO1Y6suKrn074ugkCt3XI
-
-Allison - https://ahw301.itch.io/rube-goldberg-babyyyyy
-           https://github.com/6AWesome16/RubeGoldberg
-
-Sam G: https://sgg314.itch.io/rube-goldberg-assignment
-https://github.com/sgg314/Rubegoldberg
-
-Noelle: https://ncm301.itch.io/rube-goldberg?secret=LA81JZwUff9Qvh4nwbqj35pnnng
-https://github.com/Noelledino/IntermediateDevRubeGoldberg
 
 Abby: https://abbya.itch.io/rube-goldberg-machine?secret=bkuGYzD1Yy3DNHXpSIQIjV6iTUk
 https://github.com/Abby3456/Test
 
-Rachel: https://rg3112.itch.io/rubert
-https://github.com/koloquials/week3-rube-goldberg
+Allison - https://ahw301.itch.io/rube-goldberg-babyyyyy
+           https://github.com/6AWesome16/RubeGoldberg
 
 Clair: https://rialc.itch.io/rube-goldberg-machine?secret=T2nnLDR5XW12T0OwmJUIDNoLBs
       https://github.com/Rialc/RubeGoldbergMachineFinal
 
+Jack C - https://namada.itch.io/assign03-balls?secret=zdMbgDTeNzkoDPXuIlId35SEQg
+https://github.com/4m4nd4/Week-3-Physics
+
+Jack G - https://jg4656.itch.io/creepy-christmas-of-my-despair-
+https://github.com/CreativeCauldron/CreepyChristmasOfMyDespairRubeGoldbergMachine
+
+Jack T - https://jht301.itch.io/rube-goldberg-machine?secret=WgcS9PcfZTKNwVLkZAugnNpM2qI
+https://github.com/jht301/Rube-Goldberg
+
 Jonah: https://gaynor.itch.io/rube-goldberg
 https://github.com/JonahGaynor/IntermediateDeveWeek3
 
+Keya - https://keya.itch.io/stars?secret=9Ts3PAjO1Y6suKrn074ugkCt3XI
+
 martin: https://kariomart.itch.io/rubego?secret=SyaU1TUx6VtwHmOvgTtF4IAVYk
+
+[Nick](_nick.itch.io/rube-goldberg)
+
+Noelle: https://ncm301.itch.io/rube-goldberg?secret=LA81JZwUff9Qvh4nwbqj35pnnng
+https://github.com/Noelledino/IntermediateDevRubeGoldberg
+
+Rachel: https://rg3112.itch.io/rubert
+https://github.com/koloquials/week3-rube-goldberg
+
+Sam G: https://sgg314.itch.io/rube-goldberg-assignment
+https://github.com/sgg314/Rubegoldberg
+
+Spencer P - https://spencerpilarski.itch.io/week-3-homework-rube-goldberg
+https://github.com/expomonkey/Game-Dev-Homework
 
 
 ***
