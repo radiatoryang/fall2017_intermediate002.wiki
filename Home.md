@@ -55,6 +55,7 @@ Sam G: https://sgg314.itch.io/rube-goldberg-assignment
 https://github.com/sgg314/Rubegoldberg
 
 Noelle: https://ncm301.itch.io/rube-goldberg?secret=LA81JZwUff9Qvh4nwbqj35pnnng
+https://github.com/Noelledino/IntermediateDevRubeGoldberg
 
 Abby: https://abbya.itch.io/rube-goldberg-machine?secret=bkuGYzD1Yy3DNHXpSIQIjV6iTUk
 https://github.com/Abby3456/Test
