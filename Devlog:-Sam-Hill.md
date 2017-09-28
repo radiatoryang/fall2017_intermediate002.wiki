@@ -51,3 +51,8 @@ The most interesting esoteric programming language on this list is by far LOLCOD
 Week 4: MIDTERM MILESTONE 1 
 Write 50-100 words and plan your game:
 
+I once did community service at a community center named the Children's Bureau. There I helped the librarian prepare for the activities she lead for the children as well as organize their small library. Most of my time there was spent labeling the donated books and placing them in the correct section by age; the game will probably be based on that.
+
+The player will pick up blue, red, and green colored books from a basket and place them on three different shelves based on certain age groups. Which color goes where will be displayed in the top left of the screen. You win once all the books are in their correct section.
+
+I would like it to be a first person game where you click or hit a key while looking at books to pick them up and then once again to place them on a shelf, but I will have to learn how to actually do that. I will also have to figure out how to check if all the books are in their correct place. 
