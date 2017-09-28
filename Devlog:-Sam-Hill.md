@@ -14,6 +14,8 @@ The combat, systems, monetization, and of course the catchall designer jobs all 
 
 The two jobs that surprised me would be lighter and release engineer. While it makes sense that it's its own job, I assumed that the lighter's job would fall under the environment artist or level designer's job. To be honest, I just don't even know what exactly a release engineer actually does besides apparently keep realistic deadlines.
 
+
+
 Week 2: 10PRINT ch. 10 "Introduction"
 
 1. What the heck is "platform studies"?
@@ -28,6 +30,8 @@ It is the typical starting line number in BASIC.
 
 The "1" is used to produce the same numbering using the current seed, no matter what Commodore 64 is running the program.
 
+
+
 Week 3: 10PRINT ch. 25 "Ports"
 
 1. What is a "port" in game development, and what makes a "good port"?
@@ -41,3 +45,9 @@ I definitely liked the Unicode Perl port (fig. 25.4) the most. While still looki
 3. Look at this list of esoteric programming languages... which is most interesting to you, and why?
 
 The most interesting esoteric programming language on this list is by far LOLCODE. It's hilarious, and who doesn't like lolcats? Even though it is criticized for not being very esoteric, I'd give it my vote.
+
+
+
+Week 4: MIDTERM MILESTONE 1 
+Write 50-100 words and plan your game:
+
