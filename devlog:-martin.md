@@ -7,9 +7,11 @@ NUM : MONTH : DAY: YEAR
 
 The concept I want to work on for this game is like a timeline for how I ended up working in games. It started with having limited computer time and playing old OSX's games like Bugdom on our plastic iMac then transitioned to Pokemon on the gameboy, CoD, etc.
 
-It's kinda hard to explain but basically what I have in mind is that you interact with the environment for a bit and then play the game on whatever platform is there, then it takes you into that game and when you beat that sample level it rewards you with the disc for the next platform etc. It's pretty meta
+It's kinda hard to explain but basically what I have in mind is that you interact with the environment for a bit, like grabbing the bugdom disc from across the room, putting it into the imac, and then play a simple level of bugdom, and it rewards you with the disc for the next platform etc. It's pretty meta.
 
 I think it's mostly doable, the only thing that bothers me is how to transition from the game world to the overworld environment and back
+
+I'm not the best at writing out my thoughts this probably makes no sense.
 
 
 
