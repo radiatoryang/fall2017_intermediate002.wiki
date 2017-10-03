@@ -51,6 +51,8 @@ Spencer B: https://spencerer.itch.io/midterm-milestone-1?secret=gVG6Gg3S15mzgrPZ
 
 Spencer P: https://spencerpilarski.itch.io/midterm-playground
 https://github.com/expomonkey/GameDevMidterm
+
+Allison:https://ahw301.itch.io/midterm-milestone-i
  
 ***
 # WEEK 3 HOMEWORK, due Sept 26
