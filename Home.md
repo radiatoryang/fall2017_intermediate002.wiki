@@ -63,6 +63,9 @@ Abby: https://abbya.itch.io/paper-counter-buildone?secret=pSyv7TsqOHItErEgqzeXOs
 
 Sam: https://sgg314.itch.io/midterm-project-milestone-1
      https://github.com/sgg314/SamGrantMidtermMilestone1
+
+Clair: https://github.com/Rialc/IntermediateDevMidterm
+https://rialc.itch.io/intermediatemidterm?secret=KTFiw4QMOeqP7pdOsji6h5lnZKk
  
 ***
 # WEEK 3 HOMEWORK, due Sept 26
