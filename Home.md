@@ -57,6 +57,9 @@ https://github.com/expomonkey/GameDevMidterm
 
 Allison:https://ahw301.itch.io/midterm-milestone-i
 
+Jonah: https://gaynor.itch.io/subwaysurfinprototypeweek1
+https://github.com/JonahGaynor/IntermediateDevMidterm
+
 Keya : https://keya.itch.io/midterm-memory?secret=DlbwDN4rLcLUdWEyw47hKQvggw
 
 Abby: https://abbya.itch.io/paper-counter-buildone?secret=pSyv7TsqOHItErEgqzeXOsxjDQ https://github.com/Abby3456/Midterm
