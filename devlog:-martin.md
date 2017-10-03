@@ -2,6 +2,18 @@
 
 NUM : MONTH : DAY: YEAR
 ******************************************************************************************************************
+03 : 10 : 03 : 17
+# **midterm week1**
+
+The concept I want to work on for this game is like a timeline for how I ended up working in games. It started with having limited computer time and playing old OSX's games like Bugdom on our plastic iMac then transitioned to Pokemon on the gameboy, CoD, etc.
+
+It's kinda hard to explain but basically what I have in mind is that you interact with the environment for a bit and then play the game on whatever platform is there, then it takes you into that game and when you beat that sample level it rewards you with the disc for the next platform etc. It's pretty meta
+
+I think it's mostly doable, the only thing that bothers me is how to transition from the game world to the overworld environment and back
+
+
+
+******************************************************************************************************************
 02 : 09 : 19 : 17
 # **10 PRINT**
 _what is a "port" in game development, and what makes a "good port"?_
