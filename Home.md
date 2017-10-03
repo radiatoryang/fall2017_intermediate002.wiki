@@ -28,7 +28,7 @@ https://github.com/4m4nd4/Midterm
 Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy    
 martin https://kariomart.itch.io/midterm-week1?secret=WKBERgmAQL0Jq5KrDXZ4CwKhvqY
-Nick [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)
+Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)
 Rachel: https://rg3112.itch.io/library-sim-draft-1 https://github.com/koloquials/midterm-library-simulator  
 ***
 
