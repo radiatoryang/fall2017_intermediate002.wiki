@@ -39,7 +39,8 @@ Rachel: https://rg3112.itch.io/library-sim-draft-1 https://github.com/koloquials
 ***
 link to a WebGL player + GitHub repo below
 ***
-Jack T: https://github.com/jht301/Midterm-IGD
+Jack T: https://jht301.itch.io/midterm-checkpoint?secret=TBXXolItQR0g3axiJ37GsFrVoo
+ https://github.com/jht301/Midterm-IGD
 
 Noelle: https://ncm301.itch.io/midterm-milestone-1?secret=tUULmy3UpsNdGcpJryRAVfbs4
 https://github.com/Noelledino/IntDevMidterm.git
