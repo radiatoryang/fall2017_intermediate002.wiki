@@ -41,6 +41,7 @@ link to a WebGL player + GitHub repo below
 Spencer B: https://spencerer.itch.io/midterm-milestone-1?secret=gVG6Gg3S15mzgrPZNIV4Kq5RJA
 
 Sam Hill: https://sjtre.itch.io/midterm-milestone-1?secret=0aPVNvHDdOX1ObSuWcanNurIME
+https://github.com/SJtre/MidtermMilestone1
 
 
  
