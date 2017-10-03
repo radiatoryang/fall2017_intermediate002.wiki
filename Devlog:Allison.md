@@ -19,3 +19,8 @@ but it uses the PETSCII code and runs slightly slower. This port connects the li
 
 It's not on the list but my favorite esoteric coding language is Chicken. All it is is the word chicken over and over and over again.
 -------------------------------------------------------------------------------------------------
+Week 4 Homework
+***
+
+My game concept has a player walking around on a subway platform, searching the tracks for little rat friends(little rat friends = my term for rats in the subway). Every time--EVERY TIME-- I enter the subway, I check the tracks for rats. It has become a central habit of my life since coming to new york. When they get their sights on a rat, they should press a key (space) and add that rat to their score. The rats ought to be scurrying around the tracks for you to find. The more rat friends the merrier. The game world is actually a subway platform, albeit a probably short one. I think it'll be pretty difficult to get the reticle over rat thing working. I need to learn to do that, and make sure the rats move properly.
+---------------------------------------------------------------------------------------------------
