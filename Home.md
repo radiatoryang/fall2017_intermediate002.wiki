@@ -40,10 +40,12 @@ link to a WebGL player + GitHub repo below
 ***
 Jack T: https://github.com/jht301/Midterm-IGD
 
-Spencer B: https://spencerer.itch.io/midterm-milestone-1?secret=gVG6Gg3S15mzgrPZNIV4Kq5RJA
+Noelle: https://ncm301.itch.io/midterm-milestone-1?secret=tUULmy3UpsNdGcpJryRAVfbs4
 
 Sam Hill: https://sjtre.itch.io/midterm-milestone-1?secret=0aPVNvHDdOX1ObSuWcanNurIME
 https://github.com/SJtre/MidtermMilestone1
+
+Spencer B: https://spencerer.itch.io/midterm-milestone-1?secret=gVG6Gg3S15mzgrPZNIV4Kq5RJA
 
 
  
