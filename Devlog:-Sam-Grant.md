@@ -17,3 +17,11 @@ HW: 9/12
 1) Porting is the act of adapting a program or software from one operating system to another. A good port, while a little subjective, should represent the original properly while possibly improving on its code somehow.
 2) Personally, I enjoy the unicode perl the most, simply because the outcome is so pretty.
 3) Of course, Pikachu has to be my favorite from the list. Just the thought of having made a coding language for a nonexistent race of creatures, specifically pikachus, sounds so hilarious to me.
+
+***
+
+10/2
+
+1) My game concept is the player enters a circus sideshow to see two famous freaks: The identical twins! Two people that look exactly (read: pretty much) alike! The player is offered a prize to see if they can guess which one is Sam, and which one is Ted, by throwing popcorn at either. A wrong guess, and you'll be brought into the freakshow as The World's Biggest Moron, but it's such a tough game!
+2) In the game, the player will be called to the stage to guess between two caged freaks and see if they're Sam or Ted. First, they'll have to guess which is Sam, then they'll be switched like that one cup game and they'll have to pick out Ted. The game world won't be much bigger than the stage.
+3) I'll need to learn how to make the cages move and switch around, and how to throw popcorn, but otherwise this will be alright. I hope.
