@@ -22,7 +22,9 @@ Class Slack: https://fall2017intermediate2.slack.com
 - due October 23 (that may sound like a long time but it's not)
 
 ***
-HOMEWORK GOES BELOW HERE
+Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
+https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
+
 ***
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
