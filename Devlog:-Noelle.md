@@ -1,6 +1,9 @@
 # Devlog for Intermediate Game Development
 This is the devlog for **Noelle Mazurek** for Intermediate Game Development, Fall 2017, section 02.  This log will be filled with the homework for class each week. Most of the time this will be updated regularly.  Other times it wont, but I'll try not to forget about it.
 
+## WEEK 4 HOMEWORK: Midterm Milestone 1
+Yesterday was my Mom's birthday, and Halloween was her favorite holiday in the universe.  One of my only memories of her is on Halloween when we went Trick or Treating together with my dad.  So my game is going to be that memory, a small Trick or Treat experience.  The player will walk around and get candy from different houses (but you can't cross the street, you're only like, two).  The world won't be too big, maybe four or five houses with the same interaction.  Something I want to do is have the houses randomly decide between "Trick" or "Treat" and then the player recieving a random amount of candy or getting scared!  Scared could be represented by slower movement or maybe a scare meter.  I don't think I want a lose state, because the memory is a happy one - a lose state wouldn't fit the fond recollection.  The hardest part of the project will be putting the puzzle pieces of code together - I have a lot of trouble applying code and putting it together into one solid cohesive game.  
+
 ## WEEK 3 HOMEWORK: 10PRINT
 A port is how we adapt projects from one medium to another.  A good port benefits or enhances the project via the medium.  What matters is that the essence of the project is captured.  The most interesting 10PRINT port is the Unicode Perl port because it looked pretty and the maze looks cleaner with its diagonal lines. Pikachu and Shakespeare are the most interesting esoteric programming languages for me.  Even though they aren't good for programming itself, they make me smile.  Apparently the Hello World program in Pikachu is the following:
 
