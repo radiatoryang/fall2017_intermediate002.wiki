@@ -59,6 +59,7 @@ Spencer P: https://spencerpilarski.itch.io/midterm-playground
 https://github.com/expomonkey/GameDevMidterm
 
 Allison:https://ahw301.itch.io/midterm-milestone-i
+https://github.com/6AWesome16/Midterm-First-Pass
 
 Jonah: https://gaynor.itch.io/subwaysurfinprototypeweek1
 https://github.com/JonahGaynor/IntermediateDevMidterm
