@@ -24,6 +24,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 ***
 Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
+Rachel: https://rg3112.itch.io/library-sim-draft-1 https://github.com/koloquials/midterm-library-simulator
 
 ***
 
