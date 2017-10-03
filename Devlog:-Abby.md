@@ -1,5 +1,14 @@
 This is Abby's Devlog page.
 ---
+**Devlog 04**
+
+1. I'm making a game based on the job I just quit. You count paper.
+
+2. The game world it not big at all. It is centered around the table, but you can move your head to either daydream or check the clock.
+
+3. I guess making a little clock will be the hardest, and a boredom timer. That'll be hard too.
+
+---
 **Devlog 02**
 
 "Platform Studies" is the study of the system and hardware which runs the code. This aspect of game design is incredibly important because it is near necessary to know the specs of what you're designing on before creating something that the system might not be able to run. Imagine finishing a game and not being able to test it. The importance of 10 is that lines are numbered by ten in BASIC.  Of course, this makes it more difficult to find certain lines of code when it doesn't tell you the potential 2-9 number. What I gathered about RND(1) is that RND is a function, but not a string, and that it can contain an expression rather than a value. Anything outside the parenthesis with be applied to the value returned by RND. Generally, it provides a random value between 1 and 0. When given the value of 1, produces a seed that be remain the same until RND is resent.
