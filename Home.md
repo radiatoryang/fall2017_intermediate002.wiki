@@ -22,6 +22,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 - due October 23 (that may sound like a long time but it's not)
 
 ***
+# VIP
 Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy  
 Rachel: https://rg3112.itch.io/library-sim-draft-1 https://github.com/koloquials/midterm-library-simulator  
