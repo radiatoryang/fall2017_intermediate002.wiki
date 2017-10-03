@@ -1,3 +1,6 @@
+### HW 4
+My game concept is about preventing my cat from eating my plant. I had this one really large, gorgeous potted plant and then when I came back from Japan I had a pot of dirt and like maybe 4 leaves left. She still tries to eat the plant and when I try to shoo her away she'll only leave for a second before coming back. I have a water spray bottle that I use to make her leave. The game world will be my room. The hard part about this game I think, will be modeling the plant. It has to start out as a normal plant but slowly lose leaves over time because of my cat eating it when I am asleep or out of the house. I also have to learn to make a cat AI that will wander around but consistently come back to the plant.
+
 ### HW 3
 1. A port is an adaption of a software from one hardware to another. A good port must stay faithful to the original, without the 'translator' trying to change/improve too much upon the original.
 2. I like the Apple II port. Apple II and the Commodore 64 were both written by Microsoft and based in 6052 BASIC which means it should have been fairly straightforward for 10PRINT to be ported over to the Apple II. The forward and backward slashes have one pixel of space between each other and I think it looks really aesthetically pleasing this way.
