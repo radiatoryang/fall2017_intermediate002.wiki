@@ -41,6 +41,7 @@ link to a WebGL player + GitHub repo below
 Jack T: https://github.com/jht301/Midterm-IGD
 
 Noelle: https://ncm301.itch.io/midterm-milestone-1?secret=tUULmy3UpsNdGcpJryRAVfbs4
+https://github.com/Noelledino/IntDevMidterm.git
 
 Sam Hill: https://sjtre.itch.io/midterm-milestone-1?secret=0aPVNvHDdOX1ObSuWcanNurIME
 https://github.com/SJtre/MidtermMilestone1
