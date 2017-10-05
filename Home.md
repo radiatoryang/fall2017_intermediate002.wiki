@@ -56,6 +56,7 @@ https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 martin https://kariomart.itch.io/midterm-week1?secret=WKBERgmAQL0Jq5KrDXZ4CwKhvqY  
 
 Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)  
+[https://github.com/nickbannon/midterm](https://github.com/nickbannon/midterm)
 
 Rachel: https://rg3112.itch.io/library-sim-draft-1   
 
