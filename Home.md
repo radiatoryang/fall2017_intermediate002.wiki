@@ -21,14 +21,21 @@ Class Slack: https://fall2017intermediate2.slack.com
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
 - due October 23 (that may sound like a long time but it's not)
 
+# WEEK 5, MIDTERM MILESTONE 2, due 10/10
+
+- start filling out your game world / do some simple graybox level design (see: [#Blocktober on Twitter](https://twitter.com/search?q=%23Blocktober) )
+
+- add an ending or outcome to your game -- it should be possible to win / lose / complete / end your game
+
+- start art-passing gameplay critical objects in Maya (we will learn 3D painting next week)... if your game is about collecting hot dogs, you should maybe model a hot dog, etc.
+
+- DEVLOG 05: how is your project going? (50-100 words)
+	- what design or technical problems are you encountering?
+	- are you changing the game design at all? are you making this game's scope smaller or bigger? how? why?
+	- which tasks are you ENJOYING while making this game? remember this is supposed to be fun!!
+
 ***
-# VIP
-Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years  
-https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy      
-martin https://kariomart.itch.io/midterm-week1?secret=WKBERgmAQL0Jq5KrDXZ4CwKhvqY  
-Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)  
-Rachel: https://rg3112.itch.io/library-sim-draft-1   
-https://github.com/koloquials/midterm-library-simulator    
+link to WebGL player + updated GitHub repo below here:
 ***
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
@@ -42,6 +49,18 @@ https://github.com/koloquials/midterm-library-simulator
 ***
 link to a WebGL player + GitHub repo below
 ***
+
+Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years  
+https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy      
+
+martin https://kariomart.itch.io/midterm-week1?secret=WKBERgmAQL0Jq5KrDXZ4CwKhvqY  
+
+Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)  
+
+Rachel: https://rg3112.itch.io/library-sim-draft-1   
+
+https://github.com/koloquials/midterm-library-simulator    
+
 Jack T: https://jht301.itch.io/midterm-checkpoint?secret=TBXXolItQR0g3axiJ37GsFrVoo
  https://github.com/jht301/Midterm-IGD
 
