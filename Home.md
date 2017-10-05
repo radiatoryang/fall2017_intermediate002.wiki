@@ -54,6 +54,7 @@ Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy      
 
 martin https://kariomart.itch.io/midterm-week1?secret=WKBERgmAQL0Jq5KrDXZ4CwKhvqY  
+https://github.com/kariomart/intermediate_midterm  
 
 Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-prototype)  
 [https://github.com/nickbannon/midterm](https://github.com/nickbannon/midterm)
