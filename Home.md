@@ -73,6 +73,7 @@ Sam Hill: https://sjtre.itch.io/midterm-milestone-1?secret=0aPVNvHDdOX1ObSuWcanN
 https://github.com/SJtre/MidtermMilestone1
 
 Spencer B: https://spencerer.itch.io/midterm-milestone-1?secret=gVG6Gg3S15mzgrPZNIV4Kq5RJA
+https://github.com/sbernstein9/IntermediateMidterm
 
 Spencer P: https://spencerpilarski.itch.io/midterm-playground
 https://github.com/expomonkey/GameDevMidterm
