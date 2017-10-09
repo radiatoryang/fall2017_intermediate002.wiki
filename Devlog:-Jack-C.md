@@ -25,3 +25,8 @@ The basic idea of my game is styled after really really abstract tetris, and is 
 The game window will be split into two cameras (maybe just one if it's too strange); one in a sort of normal third person view and the other will be a sidescrolling (to use game terms) view that shows a pulled out view of the game world from the side, revealing that it's a representation of graphics editing software.
 The player will only be able to move horizontally, and they'll be able to pick up colored cubes to be dropped into the main 'window', where they'll fall to the bottom so that players can make their own bad mosaics/ruin their bad mosaics with unity physics. Maybe I'll have the player warp so that physics don't get too horrible.
 Getting things to fall into place is probably going to be difficult, and because the main interactive objects will be cubes, it maybe will be hard to come up with something to model in maya that fits as the required gameplay object/powerup/pickup/item.
+
+devlog 05: how is your project going? (50-100 words):
+
+After changing the entire idea of the game, it's actually going well! It's basically Hop On Slippery Stone Simulator now, and it's been pretty fun to make so far. Putting new stones down is the most tedious aspect of it but putting in decorations is a little more fun. Playtesting it is also fun and I've become a lot better at the game so I'm not entirely sure how difficult it will be for first time players. It's funny seeing the player model (just a capsule right now) trip and fall over when they slip on a rock.
+For design problems, I'm not totally sure what the ending is going to be. It seems anticlimactic to touch a certain rock that says 'you win'.
