@@ -61,7 +61,11 @@ Sam: https://sgg314.itch.io/twin-guessing-game-02
 https://github.com/sgg314/TwinGuessingGame0.2
 
 Jonah: https://gaynor.itch.io/subway-surfing-week-2
-https://github.com/JonahGaynor/IntermediateDevMidterm
+https://github.com/JonahGaynor/IntermediateDevMidterm  
+
+[martin](https://kariomart.itch.io/midterm-week2?secret=duRhPRwUtYrMLRZ3q0eAiNehGxQ)  
+https://github.com/kariomart/intermediate_midterm    
+
 
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
