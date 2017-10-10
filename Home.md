@@ -57,6 +57,8 @@ https://spencerpilarski.itch.io/midterm-project-week-2
 Abby: https://abbya.itch.io/midterm-pt2?secret=kNgssxuXGcYSePBJ0gt6GrG9ptQ
 https://github.com/Abby3456/Midterm
 
+Sam: https://sgg314.itch.io/twin-guessing-game-02
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
