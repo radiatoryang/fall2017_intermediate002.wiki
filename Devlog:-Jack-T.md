@@ -13,3 +13,6 @@ A port in game development is when you take a game in its natural language that 
 
 DEVLOG 04: 
 My game is going to be a play-through of my commute to school every day. The player will play as myself sitting on the train with an array of things to do to keep themselves busy as the train makes its stops. The game world will consist of only the train cart and will end when the player walks off the train. The hardest part for me will probably be the 3D modeling since that is the part i know the least in but i want to challenge myself with maya so that i can get better with it. 
+
+DEVLOG 04:
+My game is going OK. it needs a lot of work this coming week but i have time so that's fine. i kind of wanted to change my game this week but i think i'll just keep going since i only have a week left. I'm still on track to finish so i haven't adjusted scope yet. i liked the 3d modeling a lot, very fun
