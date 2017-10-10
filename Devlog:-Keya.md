@@ -1,3 +1,6 @@
+### HW 5
+Actually now you are a cat trying to eat the whole plant and not the human trying to prevent you. The game doesn't end. I spent far too much time trying to make a cat and it doesn't show up in Unity for some reason so you can't tell that I did anything but uh, the cat model is there in the assets folder. It's fun to use Maya to make stuff but it's also super annoying because everything looks stupid.
+
 ### HW 4
 My game concept is about preventing my cat from eating my plant. I had this one really large, gorgeous potted plant and then when I came back from Japan I had a pot of dirt and like maybe 4 leaves left. She still tries to eat the plant and when I try to shoo her away she'll only leave for a second before coming back. I have a water spray bottle that I use to make her leave. The game world will be my room. The hard part about this game I think, will be modeling the plant. It has to start out as a normal plant but slowly lose leaves over time because of my cat eating it when I am asleep or out of the house. So I would have to make multiple 3D plant models. I also have to learn to make a cat AI that will wander around but consistently come back to the plant.
 
