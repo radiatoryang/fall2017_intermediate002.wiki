@@ -66,6 +66,9 @@ https://github.com/Noelledino/IntDevMidterm
 Allison: https://ahw301.itch.io/midterm-2nd-time
 https://github.com/6AWesome16/Midterm-First-Pass
 
+Clair: https://rialc.itch.io/intermediatemidterm?secret=KTFiw4QMOeqP7pdOsji6h5lnZKk
+https://github.com/Rialc/IntermediateDevMidterm
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
