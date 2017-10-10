@@ -49,6 +49,7 @@ Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
 https://github.com/koloquials/midterm-library-simulator 
 
 Spencer P: https://github.com/expomonkey/GameDevMidterm
+https://spencerpilarski.itch.io/midterm-project-week-2
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
