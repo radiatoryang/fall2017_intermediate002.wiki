@@ -25,3 +25,11 @@ HW: 9/12
 1) My game concept is the player enters a circus sideshow to see two famous freaks: The identical twins! Two people that look exactly (read: pretty much) alike! The player is offered a prize to see if they can guess which one is Sam, and which one is Ted, by throwing popcorn at either. A wrong guess, and you'll be brought into the freakshow as The World's Biggest Moron, but it's such a tough game!
 2) In the game, the player will be called to the stage to guess between two caged freaks and see if they're Sam or Ted. First, they'll have to guess which is Sam, then they'll be switched like that one cup game and they'll have to pick out Ted. The game world won't be much bigger than the stage.
 3) I'll need to learn how to make the cages move and switch around, and how to throw popcorn, but otherwise this will be alright. I hope.
+
+***
+
+10/9
+
+1) I am running into some weird bugs with the lighting engine of unity. The fact that I have all these stage lights makes for some strange lighting errors I'll need to check out.
+2) It's actually more or less staying the same, gameplay wise. In setting, though, you're now on a stage rather than at a circus oh well.
+3) I love making the environment! It's a lot of fun and just interesting to do.
