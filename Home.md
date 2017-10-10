@@ -39,6 +39,8 @@ Class Slack: https://fall2017intermediate2.slack.com
 ***
 link to WebGL player + updated GitHub repo below here:
 ***
+Spencer B: https://spencerer.itch.io/midterm-milestone-2?secret=XKHB9k0edHjhERBW4OTurpHMCI
+https://github.com/sbernstein9/IntermediateMidterm
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
