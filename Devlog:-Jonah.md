@@ -1,3 +1,7 @@
+Week 5:
+The only main technical issue that I've run into so far has to do with lighting. When I load and run the main scene for the first time it's fine, but after reloading the scene, it's completely devoid of light. I'm not sure why. I've also encountered the problem that I'm not nearly as fluent in Maya as I'd like to be for modeling humans. I'm not changing my scope yet, although I think I'll be changing how hard the subway lurches and how easy or hard it is to get back to an upright position. I'm really enjoying tuning the variables in my game, especially because I don't think there's an easy answer and it'll take time and work to get it right.
+
+
 Week 4: 
 My game is a survival subway riding game where the subway will lurch in some number of directions (4? 8?), and the player must keep their body from being pushed too hard in any one direction through arrow keys or WASD. The entire game takes place in one subway car and the player cannot move. I think balance will be difficult in this game, as it's possible that this could revert into an uninteresting rhythm game with a different theme to it. There will be a powerup you can grab as it flies through the subway by adjusting your body to reach it. It likely needs some other aspect to it that I haven't thought of yet. I think I'm going to need to learn more about Unity physics, specifically hinge joints.
 
