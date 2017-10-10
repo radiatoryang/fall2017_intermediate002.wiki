@@ -2,6 +2,16 @@
 
 NUM : MONTH : DAY: YEAR
 ******************************************************************************************************************
+04 : 10 : 10 : 17
+# **midterm week2**
+
+Haven't really encountered any problems as of yet, besides the fact that my vision for this project might be a little too big scope-wise.
+
+Originally I wanted there to be a couple computer games and weird meta stuff going on but instead I decided that after you boot the game up on the computer, something happens in the game that makes you want to leave the computer just to see that the entire room has transformed into the game you were playing (probably bugdom, not sure yet)
+
+I've always liked the conceptual part and then the art/polish pass. All the stuff in the middle is kinda meh. Working with boxes and just coding is kind of lame but the payoff during the final stages makes it worth it for me.
+
+******************************************************************************************************************
 03 : 10 : 03 : 17
 # **midterm week1**
 
