@@ -48,6 +48,8 @@ https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 Jack T: https://jht301.itch.io/midterm-checkpoint-2?secret=6t4rTd9rX2eqo963GUHVSztMlAM
 https://github.com/jht301/Midterm-IGD
 
+[nick](https://_nick.itch.io/midterm-week-2)
+
 Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
 https://github.com/koloquials/midterm-library-simulator
 
