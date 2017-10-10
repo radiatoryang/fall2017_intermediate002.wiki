@@ -46,7 +46,9 @@ Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 
 Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
-https://github.com/koloquials/midterm-library-simulator 
+https://github.com/koloquials/midterm-library-simulator
+
+Sam Hill: https://sjtre.itch.io/midterm-milestone-2?secret=aN74oxyj9mfaEDkLKEQxiMtJVg
 
 Spencer P: https://github.com/expomonkey/GameDevMidterm
 https://spencerpilarski.itch.io/midterm-project-week-2
