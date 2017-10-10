@@ -48,6 +48,8 @@ https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
 https://github.com/koloquials/midterm-library-simulator 
 
+Spencer P: https://github.com/expomonkey/GameDevMidterm
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
