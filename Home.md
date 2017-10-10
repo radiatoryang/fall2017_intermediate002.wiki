@@ -60,6 +60,10 @@ https://github.com/Abby3456/Midterm
 Sam: https://sgg314.itch.io/twin-guessing-game-02
 https://github.com/sgg314/TwinGuessingGame0.2
 
+Jonah: https://gaynor.itch.io/subway-surfing-week-2
+https://github.com/JonahGaynor/IntermediateDevMidterm
+
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
