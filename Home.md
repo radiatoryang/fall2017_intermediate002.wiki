@@ -57,6 +57,9 @@ https://spencerpilarski.itch.io/midterm-project-week-2
 Abby: https://abbya.itch.io/midterm-pt2?secret=kNgssxuXGcYSePBJ0gt6GrG9ptQ
 https://github.com/Abby3456/Midterm
 
+Noelle:
+https://github.com/Noelledino/IntDevMidterm
+
 Allison: https://ahw301.itch.io/midterm-2nd-time
 https://github.com/6AWesome16/Midterm-First-Pass
 
