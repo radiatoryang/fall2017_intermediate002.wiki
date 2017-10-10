@@ -53,6 +53,9 @@ https://github.com/jht301/Midterm-IGD
 Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
 https://github.com/koloquials/midterm-library-simulator
 
+Jack: https://namada.itch.io/assign04-midterm?secret=Rq93ZFQV9tQC2nWYfcu3N8LMJfs
+https://github.com/4m4nd4/Midterm
+
 Sam Hill: https://sjtre.itch.io/midterm-milestone-2?secret=aN74oxyj9mfaEDkLKEQxiMtJVg
 https://github.com/SJtre/MidtermMilestone1
 
