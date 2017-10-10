@@ -55,4 +55,12 @@ I once did community service at a community center named the Children's Bureau. 
 
 The player will pick up blue, red, and green colored books from a basket and place them on three different shelves based on certain age groups. Which color goes where will be displayed in the top left of the screen. You win once all the books are in their correct section.
 
-I would like it to be a first person game where you click or hit a key while looking at books to pick them up and then once again to place them on a shelf, but I will have to learn how to actually do that. I will also have to figure out how to check if all the books are in their correct place. 
+I would like it to be a first person game where you click or hit a key while looking at books to pick them up and then once again to place them on a shelf, but I will have to learn how to actually do that. I will also have to figure out how to check if all the books are in their correct place.
+
+Week 5: MIDTERM MILESTONE 2
+
+Once I imported the bookshelf models I realized that putting the books in a trigger larger than the book itself will make it unable to be picked up. While I did momentarily fix it, the books now are able to trigger the shelf checks, but it can be slightly difficult to get them exactly in the trigger.
+
+I'm not changing the design of the game at all.
+
+The thing I mostly enjoy is seeing everything work correctly in the end, especially things that give immediate feedback to the player.
