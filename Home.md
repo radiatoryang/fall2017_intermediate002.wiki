@@ -57,16 +57,8 @@ https://spencerpilarski.itch.io/midterm-project-week-2
 Abby: https://abbya.itch.io/midterm-pt2?secret=kNgssxuXGcYSePBJ0gt6GrG9ptQ
 https://github.com/Abby3456/Midterm
 
-Sam: https://sgg314.itch.io/twin-guessing-game-02
-https://github.com/sgg314/TwinGuessingGame0.2
-
-Jonah: https://gaynor.itch.io/subway-surfing-week-2
-https://github.com/JonahGaynor/IntermediateDevMidterm  
-
-[martin](https://kariomart.itch.io/midterm-week2?secret=duRhPRwUtYrMLRZ3q0eAiNehGxQ)  
-https://github.com/kariomart/intermediate_midterm    
-
-
+Allison: https://ahw301.itch.io/midterm-2nd-time
+https://github.com/6AWesome16/Midterm-First-Pass
 
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
