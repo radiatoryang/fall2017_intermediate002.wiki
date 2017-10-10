@@ -49,6 +49,7 @@ Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
 https://github.com/koloquials/midterm-library-simulator
 
 Sam Hill: https://sjtre.itch.io/midterm-milestone-2?secret=aN74oxyj9mfaEDkLKEQxiMtJVg
+https://github.com/SJtre/MidtermMilestone1
 
 Spencer P: https://github.com/expomonkey/GameDevMidterm
 https://spencerpilarski.itch.io/midterm-project-week-2
