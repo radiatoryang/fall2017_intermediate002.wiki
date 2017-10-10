@@ -42,6 +42,9 @@ link to WebGL player + updated GitHub repo below here:
 Spencer B: https://spencerer.itch.io/midterm-milestone-2?secret=XKHB9k0edHjhERBW4OTurpHMCI
 https://github.com/sbernstein9/IntermediateMidterm
 
+Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
+https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
