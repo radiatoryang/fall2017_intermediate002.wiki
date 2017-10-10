@@ -23,7 +23,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
 - due October 23 (that may sound like a long time but it's not)
 
-# WEEK 5, MIDTERM MILESTONE 2, due 10/10
+# WEEK 5, MIDTERM MILESGNOME 2, due 10/10
 
 - start filling out your game world / do some simple graybox level design (see: [#Blocktober on Twitter](https://twitter.com/search?q=%23Blocktober) )
 
