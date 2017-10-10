@@ -23,4 +23,7 @@ Week 4 Homework
 ***
 
 My game concept has a player walking around on a subway platform, searching the tracks for little rat friends(little rat friends = my term for rats in the subway). Every time--EVERY TIME-- I enter the subway, I check the tracks for rats. It has become a central habit of my life since coming to new york. When they get their sights on a rat, they should press a key (space) and add that rat to their score. The rats ought to be scurrying around the tracks for you to find. The more rat friends the merrier. The game world is actually a subway platform, albeit a probably short one. I think it'll be pretty difficult to get the reticle over rat thing working. I need to learn to do that, and make sure the rats move properly.
----------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------
+Week 5 Homework
+***
+The first technical issue I found was rats not being destroyed when I wanted, which has since been fixed. Next up is the issue with the train, which needs to destroy rats it passes over. I am changing the game design a bit by adding an end to the game. When the train asset comes and goes over the rats, it will destroy all those remaining that haven't been caught, effectively ending the game. This increases the scope, since adding an end is extra work. On top of that, having a concrete end will enable me to possibly add in a round system. I looooooove modeling my rats, and they shall be perfect.
