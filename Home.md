@@ -46,7 +46,7 @@ Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 
 Jack T: https://jht301.itch.io/midterm-checkpoint-2?secret=6t4rTd9rX2eqo963GUHVSztMlAM
-https://github.com/jht301/Midterm-IGD
+https://github.com/jht301/Midterm_INTERGD
 
 [nick](https://_nick.itch.io/midterm-week-2)
 
