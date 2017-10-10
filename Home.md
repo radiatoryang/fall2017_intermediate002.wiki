@@ -45,6 +45,9 @@ https://github.com/sbernstein9/IntermediateMidterm
 Jack G: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years
 https://github.com/CreativeCauldron/Running-Food-Oh-What-a-Joy
 
+Rachel: https://rg3112.itch.io/library-simulator-part-2-electric-boogaloo
+https://github.com/koloquials/midterm-library-simulator 
+
 # WEEK 4 HOMEWORK: MIDTERM MILESTONE 1, due October 3
 - devlog 04: write 50-100 words and plan your game:
 	- what is your game concept?
@@ -67,7 +70,6 @@ Nick: [https://nick-1.itch.io/midterm-prototype](https://nick-1.itch.io/midterm-
 [https://github.com/nickbannon/midterm](https://github.com/nickbannon/midterm)
 
 Rachel: https://rg3112.itch.io/library-sim-draft-1   
-
 https://github.com/koloquials/midterm-library-simulator    
 
 Jack T: https://jht301.itch.io/midterm-checkpoint?secret=TBXXolItQR0g3axiJ37GsFrVoo
