@@ -1,5 +1,14 @@
 This is Abby's Devlog page.
 ---
+**Devlog 05**
+
+1. I've found that making the gameplay stop after the player quits or the game ends pretty difficult and, frankly, it still doesn't work. Also, figuring out what to model is pretty hard because the whole world could reasonably be constructed out of blocks.
+
+2. The game design isn't really changing. You still count paper under a time limit.
+
+3. The fun part is really being able to find ways of shoehorning pictures of my dog into things.
+
+---
 **Devlog 04**
 
 1. I'm making a game based on the job I just quit. You count paper.
