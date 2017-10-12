@@ -23,6 +23,33 @@ Class Slack: https://fall2017intermediate2.slack.com
 - TERRAIN TOOL IS BANNED, UNITY STANDARD ASSETS ARE BANNED
 - due October 23 (that may sound like a long time but it's not)
 
+***
+
+# WEEK 6, MIDTERM MILESTONE 3, due 10/17
+
+- make sure your game is REALLY playable, make sure it ends somehow / has outcomes
+
+- begin art passing: (at least model in Maya, but ideally start painting it too)
+	- a character
+	- a gameplay object / powerup / pickup
+	- a environment / world object
+
+- we'll start playtesting with peers! export to WebGL!! keep updating your github repo
+
+- DEVLOG 06:
+	- generally, how is this project going for you? good or bad? why?
+	- what are your current problems? what tasks do you have left to do?
+	- name 1 thing that felt OK / good / satisfying / or surprising while making your game? 
+
+***
+add links to your Milestone 3 WebGL player below here:
+***
+
+
+
+
+
+
 # WEEK 5, MIDTERM MILESGNOME 2, due 10/10
 
 - start filling out your game world / do some simple graybox level design (see: [#Blocktober on Twitter](https://twitter.com/search?q=%23Blocktober) )
