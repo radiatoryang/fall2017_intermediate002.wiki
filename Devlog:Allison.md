@@ -17,3 +17,6 @@ My game concept has a player walking around on a subway platform, searching the 
 
 # Week 5 Homework
 The first technical issue I found was rats not being destroyed when I wanted, which has since been fixed. Next up is the issue with the train, which needs to destroy rats it passes over. I am changing the game design a bit by adding an end to the game. When the train asset comes and goes over the rats, it will destroy all those remaining that haven't been caught, effectively ending the game. This increases the scope, since adding an end is extra work. On top of that, having a concrete end will enable me to possibly add in a round system. I looooooove modeling my rats, and they shall be perfect.♥♥♥
+
+#Week 6 Homework
+This project is going pretty well for me. I have the rats working the way I want to, and the trains come by and get rid of the rats at the end. My current problem is my trying to make the round system work, once the rats are gone I want a bit of time, then it loads a new scene, with more rats. It was so satisfying when the instantiation of the rats worked. I went from manually creating 11 rats, to making them all at once with a few lines of code.
