@@ -53,7 +53,7 @@ https://github.com/6AWesome16/Midterm-First-Pass
 
 Rachel: https://rg3112.itch.io/library-simulator-the-third
 
-Jack Something: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years?secret=jUZuwqbo0xXBxGyo5qH74slG7EQ
+Jack G.: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years?secret=jUZuwqbo0xXBxGyo5qH74slG7EQ
 
 Spencer P: https://spencerpilarski.itch.io/midterm-demo-for-playtesting-v17
 
