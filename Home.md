@@ -45,6 +45,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 add links to your Milestone 3 WebGL player below here:
 ***
 Allison: https://ahw301.itch.io/midterm-3rd-pass 
+https://github.com/6AWesome16/Midterm-First-Pass
  
 [martin](https://kariomart.itch.io/midterm-week3?secret=oL9hETW8FVITJhDNMoXViPef24)
 
