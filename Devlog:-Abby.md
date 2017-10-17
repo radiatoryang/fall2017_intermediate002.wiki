@@ -1,5 +1,14 @@
 This is Abby's Devlog page.
 ---
+**Devlog 06**
+
+1. The project is going fine. I'm reaching a point where I don't really know how to do what I need to finish.
+
+2. I want it so that when a damaged paper is packaged, it doesn't count, but I can't figure it out.
+
+3. Making it function at all was surprisingly easy, especially considering that I'm not the best programmer.
+
+---
 **Devlog 05**
 
 1. I've found that making the gameplay stop after the player quits or the game ends pretty difficult and, frankly, it still doesn't work. Also, figuring out what to model is pretty hard because the whole world could reasonably be constructed out of blocks.
