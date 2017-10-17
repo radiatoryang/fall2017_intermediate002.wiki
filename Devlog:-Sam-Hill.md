@@ -64,3 +64,11 @@ Once I imported the bookshelf models I realized that putting the books in a trig
 I'm not changing the design of the game at all.
 
 The thing I mostly enjoy is seeing everything work correctly in the end, especially things that give immediate feedback to the player.
+
+Week 6: MIDTERM MILESTONE 3
+
+I think my project is going pretty smoothly. I think the scope I chose was suitable to the amount of time I usually have. This way I can meet the requirements and then try to make things better/more fun along the way.
+
+I just recently ran into the problem that it seems to be lagging in the browser as well as I can't seem to get the scene to restart easily.
+
+When I put in the models for the little girls I decided to make them pickupable, which I thought was hilarious and fun.
