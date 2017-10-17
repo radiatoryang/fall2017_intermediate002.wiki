@@ -1,6 +1,9 @@
 # Devlog for Intermediate Game Development
 This is the devlog for **Noelle Mazurek** for Intermediate Game Development, Fall 2017, section 02.  This log will be filled with the homework for class each week. Most of the time this will be updated regularly.  Other times it wont, but I'll try not to forget about it.
 
+## WEEK 6 HOMEWORK: Midterm Milestone 3
+"Oh Hi Noelle how's your midterm going?" Oh everything is on fire, but that's okay.  A lot still isn't done, so I have a ton of work to do.  My favorite part has been... Honestly?  All of it?  But also none of it?  It's hard to explain, but I feel like a part of that confliction is the pleasure of Game Design overall.  My Trick or Treat script broke today.  That's good.  I don't know how to end my game.  I want to also make it more... interactive? There needs to be more agency, or it's literallly just a bad walking simulator, which is bad.  When we playtest, I'll be able to get feedback on the project's ideas and hopefully find some good solutions to my problems.
+
 ## WEEK 5 HOMEWORK: Midterm Milestone 2
 My midterm is going alright, I guess. I don't really know a lot about programming, so I struggle a lot with figuring out how to code things.  As for changing the design, I have trouble with the core mechanic because I wanted to change it, and I don't know how to make that change.  I should ask for help probably.  The core mechanic prototype needed to be bigger, so I expanded the map, but I still need to script the house so that the player can get "trick" or "treat" from the door.  I don't really know what I'm doing.  Lastly, enjoying stuff - I'm not really having fun at all.  I just feel tired and drained, so nothing really makes me feel happy lately.  So far I'm just not happy, period. Haha. 
 
