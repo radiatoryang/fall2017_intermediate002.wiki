@@ -1,3 +1,7 @@
+Week 6:
+I think this project is going alright for me. I've accidentally stumbled upon some things that made my game better. I still need to 3D model my main character and some purely cosmetic features like the doors of the subway car. I have several simple fix problems that I don't quite know how to solve, but I hope to have resolved by next week. Getting my player controls and camera movement working was very satisfying, and I'm excited to get to tuning and finishing the project.
+
+
 Week 5:
 The only main technical issue that I've run into so far has to do with lighting. When I load and run the main scene for the first time it's fine, but after reloading the scene, it's completely devoid of light. I'm not sure why. I've also encountered the problem that I'm not nearly as fluent in Maya as I'd like to be for modeling humans. I'm not changing my scope yet, although I think I'll be changing how hard the subway lurches and how easy or hard it is to get back to an upright position. I'm really enjoying tuning the variables in my game, especially because I don't think there's an easy answer and it'll take time and work to get it right.
 
