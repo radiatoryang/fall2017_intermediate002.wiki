@@ -6,13 +6,15 @@ NUM : MONTH : DAY : YEAR
 # **midterm week3**
 
 _generally, how is this project going for you? good or bad? why?_
+
 I think it's going well. Part of the problem I was having is that I wasn't really satisfied with making a smaller scope game but I think I found a good balance of a game that's ambitious but not necessarily too big scope. Also, I find 3D game pretty frustrating in general because it takes a lot more effort to get to a nice aesthetic than it does in 2D. I'm getting there though. 
 
-_what are your current problems? what tasks do you have left to do?_
+_what are your current problems? what tasks do you have left to do?_  
 
 Since I crunched out the majority of the project in the last ~10 hrs, there isn't too much left to do. Besides a couple models (squirrel, key, gate, some kitchen stuff) I just need to polish stuff like the sound design and stuff and stuff like that.
 
 _name 1 thing that felt OK / good / satisfying / or surprising while making your game?_
+
 My player cursor is dynamic, and I think it feels good to use.
 
 ****************************************************************************************************************
