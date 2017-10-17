@@ -17,3 +17,7 @@ My game is going to be a reflection of my time as a camp counselor for a camp ne
 Week 5 Homework:
 
 I'm having a huge problem getting the character to jump. I've tried every possible way in the code and it still isn't working so I think it must have something to do with the setting in the unity editor itself. When I try, the character just teleports high up then starts to fall. I think my scope is going to be about the same. Still two levels. I really enjoyed creating the mechanics for the game. Figuring out a way for the player to pick up and put down the children was incredibly fun and rewarding. I love doing stuff like that
+
+Week 6 Homework:
+
+I think this project is going really well but im having trouble thinking of ways to make it better. I finished the mechanics after week two and since then it has just been adding art and fixing bugs. I'm not sure how to take it to the next level. My current problems with my current game is that it is too easy, and that my jump seems super stunted, like the player is hitting a ceiling every time they jump. I really enjoyed coding the mechanic that would let the player pick up the kids. It was a great challenge that was very rewarding to complete
