@@ -62,6 +62,8 @@ Abby: https://abbya.itch.io/paper-project-3?secret=2UYIw9k3gEPB2PY8m3lJhKEk4g
 Sam G: https://sgg314.itch.io/twinsanity-3-i-guess
 https://github.com/sgg314/TwinGuessingGame0.3
 
+Sam H: https://sjtre.itch.io/midterm-milestone-3?secret=4VQ6Z7RmfkQ4OyLpqReS6U5mw
+https://github.com/SJtre/MidtermMilestone1
 
 # WEEK 5, MIDTERM MILESGNOME 2, due 10/10
 
