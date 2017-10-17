@@ -46,7 +46,7 @@ add links to your Milestone 3 WebGL player below here:
 ***
 Allison: https://ahw301.itch.io/midterm-3rd-pass  
 [martin](https://kariomart.itch.io/midterm-week3?secret=oL9hETW8FVITJhDNMoXViPef24)
-
+Rachel: https://rg3112.itch.io/library-simulator-the-third
 
 
 
