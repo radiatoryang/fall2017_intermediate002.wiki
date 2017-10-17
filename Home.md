@@ -50,6 +50,8 @@ Allison: https://ahw301.itch.io/midterm-3rd-pass
 
 Rachel: https://rg3112.itch.io/library-simulator-the-third
 
+Jack: https://jg4656.itch.io/ive-worked-at-the-same-restaurant-for-six-years?secret=jUZuwqbo0xXBxGyo5qH74slG7EQ
+
 
 
 
