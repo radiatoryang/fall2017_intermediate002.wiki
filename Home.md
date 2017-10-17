@@ -71,6 +71,9 @@ https://github.com/JonahGaynor/IntermediateDevMidterm
 Spencer B: https://spencerer.itch.io/midterm-milestone-3?secret=U2PMFsBQz1ky44AEQPhkCPijYp8
 https://github.com/sbernstein9/IntermediateMidterm
 
+Clair: https://rialc.itch.io/intermediatemidterm?secret=KTFiw4QMOeqP7pdOsji6h5lnZKk
+https://github.com/Rialc/IntermediateDevMidterm
+
 
 # WEEK 5, MIDTERM MILESGNOME 2, due 10/10
 
