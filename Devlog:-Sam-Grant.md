@@ -33,3 +33,12 @@ HW: 9/12
 1) I am running into some weird bugs with the lighting engine of unity. The fact that I have all these stage lights makes for some strange lighting errors I'll need to check out.
 2) It's actually more or less staying the same, gameplay wise. In setting, though, you're now on a stage rather than at a circus oh well.
 3) I love making the environment! It's a lot of fun and just interesting to do.
+
+
+***
+
+10/17
+
+1) The game is going well, but I feel like I'm starting to run into coding trouble. I saw this coming, but in the end it's still a problem I have to fix.
+2) My current problem is figuring out how to get the game to work with multiple questions. I've got a reset scenario going for me, but I need to figure out how to add new instances.
+3) I feel good when the coding is done?
