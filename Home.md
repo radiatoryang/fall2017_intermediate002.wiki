@@ -66,6 +66,7 @@ Sam H: https://sjtre.itch.io/midterm-milestone-3?secret=4VQ6Z7RmfkQ4OyLpqReS6U5m
 https://github.com/SJtre/MidtermMilestone1
 
 Jonah: https://gaynor.itch.io/subway-riding-week-3-prototype
+https://github.com/JonahGaynor/IntermediateDevMidterm
 
 # WEEK 5, MIDTERM MILESGNOME 2, due 10/10
 
