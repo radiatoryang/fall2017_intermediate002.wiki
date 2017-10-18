@@ -25,6 +25,17 @@ Class Slack: https://fall2017intermediate2.slack.com
 
 ***
 
+# WEEK 7, MIDTERM RELEASE, due 10/24
+- "finish" and release your midterm! (it won't feel perfect, it won't feel 100% finished... release it anyway)
+	- you must submit BEFORE the timer ends, via https://itch.io/jam/nyu-fall2017-midterms2
+	
+- release your game: send your game to at least 1 person who does not live in NYC
+	- send a private link to friends or family? post a public link on your social media?
+	- either way, get some kind of comment / reaction / feedback from the player
+
+***
+***
+
 # WEEK 6, MIDTERM MILESTONE 3, due 10/17
 
 - make sure your game is REALLY playable, make sure it ends somehow / has outcomes
