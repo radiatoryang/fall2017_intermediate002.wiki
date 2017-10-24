@@ -42,3 +42,12 @@ HW: 9/12
 1) The game is going well, but I feel like I'm starting to run into coding trouble. I saw this coming, but in the end it's still a problem I have to fix.
 2) My current problem is figuring out how to get the game to work with multiple questions. I've got a reset scenario going for me, but I need to figure out how to add new instances.
 3) I feel good when the coding is done?
+
+
+***
+
+10/24
+
+a) The game is about the struggle with figuring out which twin is which between my brother and I. As identical twins, it has become a major part of our lives - not the struggle with individuality, but rather the struggle other people have telling us apart. So, I turned it into what it always felt like - circus freakshow.
+
+b) The game itself was fun to make, seeing my idea come together piece by piece. I especially enjoyed making textures in that model painting program, and I definitely liked putting together the environment - even if it turned out quite different than I originally imagined. I did *not* like the coding aspect, as it just feels tedious and confusing to me, despite how necessary it is.
