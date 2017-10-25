@@ -1,5 +1,24 @@
 Class Slack: https://fall2017intermediate2.slack.com
 
+![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
+
+# WEEK 8, INTRO TO PROC GEN LAB
+- go to https://github.com/radiatoryang/nyu_vlambeerLab
+- FORK the repo to your account, then CLONE your fork to your laptop.
+- open the project folder in Unity, open Assets/scripts/Pathmaker.cs, read the instructions
+- you will be making something kind of like [what Vlambeer did for "Nuclear Throne"](http://rami-ismail.squarespace.com/blog/2013/04/02/random-level-generation-in-wasteland-kings)
+- EXAMPLE FROM PAST SEMESTER: https://rahuljoshi.itch.io/floor-generator?secret=dadn6bQ43QKOu0uNqd101Cayw
+
+***
+add links to your WebGL demo + forked GitHub repo below:
+***
+
+
+
+
+           
+         
+
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
