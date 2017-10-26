@@ -72,3 +72,11 @@ I think my project is going pretty smoothly. I think the scope I chose was suita
 I just recently ran into the problem that it seems to be lagging in the browser as well as I can't seem to get the scene to restart easily.
 
 When I put in the models for the little girls I decided to make them pickupable, which I thought was hilarious and fun.
+
+Week 8: "What do Prototypes Prototype?"
+
+1. According to Apple, what are the 4 different kinds of prototypes?
+
+2. What type of prototype is example 2, and why?
+
+3. What type of prototype is example 10, and why?
