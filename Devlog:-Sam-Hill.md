@@ -76,7 +76,10 @@ When I put in the models for the little girls I decided to make them pickupable,
 Week 8: "What do Prototypes Prototype?"
 
 1. According to Apple, what are the 4 different kinds of prototypes?
+Role, Look and Feel, Implementation, Resolution.
 
 2. What type of prototype is example 2, and why?
+Example 2 is a prototype mostly used to determine the look and feel of the user interface. It did not represent how the final product would necessarily work or the role it would play.
 
 3. What type of prototype is example 10, and why?
+The pizza box prototype was used to gauge how the user would handle and carry the computer. The pizza box was weighted in order to study how and with what someone would carry the the box with. This was successful because it took very little time to implement and the data they got was very helpful. This prototype was focusing on literally only the feel of the weighted computer.
