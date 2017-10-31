@@ -33,6 +33,8 @@ Jack C: https://4m4nd4.itch.io/tiny-leaf-maze-generator || https://github.com/4m
 Jonah: https://gaynor.itch.io/proc-gen
 https://github.com/JonahGaynor/nyu_vlambeerLab
 
+Noelle: https://noelledino.itch.io/procgen?secret=IuHtnIuN2orOsmzuvzEtgNPZrk
+https://github.com/Noelledino/nyu_vlambeerLab
 
 Spencer B: https://github.com/sbernstein9/nyu_vlambeerLab 
 
