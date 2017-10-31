@@ -19,6 +19,8 @@ Class Slack: https://fall2017intermediate2.slack.com
 ***
 add links to your WebGL demo + forked GitHub repo below:
 ***
+Spencer P: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/expomonkey/nyu_vlambeerLab
+
 Jack T: https://jht301.itch.io/proc-gen https://github.com/jht301/nyu_vlambeerLab
 rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms |https://github.com/koloquials/nyu_vlambeerLab  
 Jack G: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab    
@@ -31,7 +33,6 @@ Jack C: https://4m4nd4.itch.io/tiny-leaf-maze-generator || https://github.com/4m
 Jonah: https://gaynor.itch.io/proc-gen
 https://github.com/JonahGaynor/nyu_vlambeerLab
 
-Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/expomonkey/nyu_vlambeerLab
 
 Spencer B: https://github.com/sbernstein9/nyu_vlambeerLab 
 
