@@ -1,6 +1,15 @@
 This is Nick's devlog, where you can learn about all the cool stuff he's working on and throw some compliments, suggestions or critiques his way. 
 
 
+
+Week 8 - Apple
+The 4 types of prototypes according to Apple are role, implementation, look-and-feel and integration. Example 2 is a Look and Feel prototype for a 3D space planning application. It's Look and Feel because its purpose was to "get feedback from users as quickly as possible as to whether the look and feel of the handle box interface was promising."
+
+what type of prototype is example 10, and why?
+Example 10 is also a Look and Feel prototype, just more than the other two examples because it's physical and more hands on.
+
+
+
 Week 5 - Midterm Week 2
 I expanded the concept to include a "combat" stage once you find the correct match. This stage isn't really combat, but will be set up like one where there is an enemy (dragon?) attacking you and you have to run away from it and survive as long as possible. This part won't be winnable, but the player will just try to survive as long as possible (cause love can't be won, right?). So it becomes a high score game. I'm having some trouble modeling since a dragon might be out of scope, but hope to complete it and have it be respectable. I made the scope bigger because before it was too small, and feel like I have enough to do/can complete by the deadline. I enjoy how metaphorical this game is, how the parts of it are pretty abstract but come together in an interesting way. I also really enjoyed crowd-sourcing data to get for each of the matches.
 
