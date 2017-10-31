@@ -3,10 +3,7 @@ This is Nick's devlog, where you can learn about all the cool stuff he's working
 
 
 Week 8 - Apple
-The 4 types of prototypes according to Apple are role, implementation, look-and-feel and integration. Example 2 is a Look and Feel prototype for a 3D space planning application. It's Look and Feel because its purpose was to "get feedback from users as quickly as possible as to whether the look and feel of the handle box interface was promising."
-
-what type of prototype is example 10, and why?
-Example 10 is also a Look and Feel prototype, just more than the other two examples because it's physical and more hands on.
+The 4 types of prototypes according to Apple are role, implementation, look-and-feel and integration. The second example is a look-and-feel prototype for a 3D space planning application. It's look-and-feel because its purpose was to "get feedback from users as quickly as possible as to whether the look and feel of the handle box interface was promising." The tenth example is also a look-and-feel prototype, just more than the other two examples because it's physical and more hands on.
 
 
 
