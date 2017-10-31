@@ -19,7 +19,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 ***
 add links to your WebGL demo + forked GitHub repo below:
 ***
-Jack T: https://jht301.itch.io/proc-gen
+Jack T: https://jht301.itch.io/proc-gen https://github.com/jht301/nyu_vlambeerLab
 rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms |https://github.com/koloquials/nyu_vlambeerLab  
 Jack: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab    
   
