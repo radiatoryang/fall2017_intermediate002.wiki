@@ -32,7 +32,7 @@ Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/
 
 Abby: https://abbya.itch.io/path-generator?secret=zxxNJgLWM3ExqyzqRivpW1Jf0o | https://github.com/Abby3456/nyu_vlambeerLab
 
-[martin](https://kariomart.itch.io/procgen?secret=KwzyMVCdo67KpNehLpMDzi7oE) [nayeri](https://github.com/kariomart/nyu_vlambeerLab)
+[martin](https://kariomart.itch.io/procgen?secret=KwzyMVCdo67KpNehLpMDzi7oE) & [nayeri](https://github.com/kariomart/nyu_vlambeerLab)
 
 
            
