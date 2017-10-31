@@ -1,5 +1,10 @@
 Class Slack: https://fall2017intermediate2.slack.com
 
+things you need to do:
+- make a Slack channel on our class Slack, and invite Robert and Milan to it
+- have clear consensus on the game your group wants to clone
+- write a 1 page design document that defines the SCOPE of your clone; how much are you cloning, which levels, how many?
+
 list of possible games you can try to clone:
 - Doom 1 (first person arcade shooter, complex tuning and level design)
 - Superhot (balancing game feel, stylized low poly)
