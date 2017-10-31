@@ -5,6 +5,7 @@ things you need to do:
 - have clear consensus on the game your group wants to clone
 - ideally, GO TO THE GAME LIBRARY AND PLAY THE GAME YOU'RE CLONING
 - write a 1 page design document that defines the SCOPE of your clone; how much are you cloning, which levels, how many?
+- DO NOT START CODING OR WORKING IN UNITY UNTIL THURSDAY
 
 list of possible games you can try to clone:
 - Doom 1 (first person arcade shooter, complex tuning and level design)
