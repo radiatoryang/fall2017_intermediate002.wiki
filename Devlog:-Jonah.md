@@ -1,8 +1,6 @@
-Playtest notes: 
-- Have walls light up with direction of force
-- Add timer
-- Optimize
-- Difficulty doesn't increase
+Week 8:
+According to Apple, the four different types of prototypes are: Role prototypes, look and feel prototypes, implementation prototypes, and integration prototypes. Example two is a look and feel prototype, and example ten is a look and feel prototype as well. While example two focuses on prototyping the look, example ten prototypes the feel of the object, trying to replicate the size and feel of a computer.
+
 
 Week 6:
 I think this project is going alright for me. I've accidentally stumbled upon some things that made my game better. I still need to 3D model my main character and some purely cosmetic features like the doors of the subway car. I have several simple fix problems that I don't quite know how to solve, but I hope to have resolved by next week. Getting my player controls and camera movement working was very satisfying, and I'm excited to get to tuning and finishing the project.
