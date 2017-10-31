@@ -25,7 +25,7 @@ Jack: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/C
 [nick](_nick.itch.io/clone-throne-gen)  
 Sam G: https://sgg314.itch.io/procedural-level-builder https://github.com/sgg314/ProceduralLevelMaker.git  
 
-Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||
+Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/expomonkey/nyu_vlambeerLab
 
 
            
