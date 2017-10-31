@@ -20,7 +20,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 add links to your WebGL demo + forked GitHub repo below:
 ***
 
-rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms | wip
+rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms | https://github.com/koloquials/nyu_vlambeerLab
 
 
            
