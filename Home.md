@@ -22,7 +22,7 @@ add links to your WebGL demo + forked GitHub repo below:
 
 rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms | https://github.com/koloquials/nyu_vlambeerLab
 Jack: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab
-Sam G: https://sgg314.itch.io/procedural-level-builder
+Sam G: https://sgg314.itch.io/procedural-level-builder https://github.com/sgg314/ProceduralLevelMaker.git
 
 
            
