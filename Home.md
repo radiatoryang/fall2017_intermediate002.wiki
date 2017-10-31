@@ -21,7 +21,7 @@ add links to your WebGL demo + forked GitHub repo below:
 ***
 Jack T: https://jht301.itch.io/proc-gen https://github.com/jht301/nyu_vlambeerLab
 rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms |https://github.com/koloquials/nyu_vlambeerLab  
-Jack: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab    
+Jack G: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab    
   
 [bannon](https://github.com/nickbannon/nyu_vlambeerLab), [nick](https://nick-1.itch.io/throne-clone-gen)
 
