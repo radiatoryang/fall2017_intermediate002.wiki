@@ -33,6 +33,8 @@ https://github.com/JonahGaynor/nyu_vlambeerLab
 
 Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/expomonkey/nyu_vlambeerLab
 
+Spencer B: https://github.com/sbernstein9/nyu_vlambeerLab 
+
 Abby: https://abbya.itch.io/path-generator?secret=zxxNJgLWM3ExqyzqRivpW1Jf0o | https://github.com/Abby3456/nyu_vlambeerLab
 
 [martin](https://kariomart.itch.io/procgen?secret=KwzyMVCdo67KpNehLpMDzi7oE) & [nayeri](https://github.com/kariomart/nyu_vlambeerLab)
