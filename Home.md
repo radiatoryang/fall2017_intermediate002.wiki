@@ -19,6 +19,9 @@ Class Slack: https://fall2017intermediate2.slack.com
 ***
 add links to your WebGL demo + forked GitHub repo below:
 ***
+Allison: https://ahw301.itch.io/procedural-map
+https://github.com/6AWesome16/nyu_vlambeerLab
+
 Spencer P: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/expomonkey/nyu_vlambeerLab
 
 Jack T: https://jht301.itch.io/proc-gen https://github.com/jht301/nyu_vlambeerLab
@@ -44,8 +47,7 @@ Abby: https://abbya.itch.io/path-generator?secret=zxxNJgLWM3ExqyzqRivpW1Jf0o | h
 
 Clair: https://rialc.itch.io/procedural-gen?secret=SgCj91NT3PvqXXSyO6VU0D4mzk8
 
-Allison: https://ahw301.itch.io/procedural-map
-https://github.com/6AWesome16/nyu_vlambeerLab
+
            
          
 
