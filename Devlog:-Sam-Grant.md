@@ -51,3 +51,13 @@ HW: 9/12
 a) The game is about the struggle with figuring out which twin is which between my brother and I. As identical twins, it has become a major part of our lives - not the struggle with individuality, but rather the struggle other people have telling us apart. So, I turned it into what it always felt like - circus freakshow.
 
 b) The game itself was fun to make, seeing my idea come together piece by piece. I especially enjoyed making textures in that model painting program, and I definitely liked putting together the environment - even if it turned out quite different than I originally imagined. I did *not* like the coding aspect, as it just feels tedious and confusing to me, despite how necessary it is.
+
+***
+
+Halloween 10/31
+
+a) The four kinds of prototypes are Role Prototypes, Look & Feel Prototypes, Implementation Prototypes, and Integration Prototypes.
+
+b) Example 2 is a Look & Feel Prototype, as stated beneath the image, because it is merely meant to convey how the last result (a space-planning application) would feel like to use, and how it would look to the user.
+
+c) Example 10 is a Role Prototype, as it is meant to simply fill the role of whatever he was going to actually use it for (as a personal, portable computer). The pizza box was just weighted, unfunctional cardboard, so naturally it couldn't be much else.
