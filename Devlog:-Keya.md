@@ -1,6 +1,9 @@
 ### HW 8
 The four kinds of prototypes are: Role prototypes, model prototypes, implementation prototypes and integration prototypes.
 
+Example 2 is a look and feel prototype b/c the goal was to get feedback from users as fast as possible.
+Example 10 is also a look and feel prototype, the feedback is just much more physical than the other examples.
+
 ### HW 6
 I should be coding more but the Maya part is a lot more fun. Tragically I thought the playable thing was Thursday and not Tuesday, aka today, so this will be an impending disaster. Sorry. I guess coding the rest of my game is the stuff I have left to do...eat plant, options when human box sprays cat (you) and you lose all your health (cuddle with owner, scratch owner, meow/purr, etc and those options will regain you some hp to keep eating the plant later), and then timer for how long you have to eat the whole plant. For now you can move around and lose health when the human box runs into you. The box human is always guarding the plant and never leaves, which is bad, but definitely fixable.
 
