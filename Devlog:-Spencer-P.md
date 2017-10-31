@@ -21,3 +21,8 @@ I'm having a huge problem getting the character to jump. I've tried every possib
 Week 6 Homework:
 
 I think this project is going really well but im having trouble thinking of ways to make it better. I finished the mechanics after week two and since then it has just been adding art and fixing bugs. I'm not sure how to take it to the next level. My current problems with my current game is that it is too easy, and that my jump seems super stunted, like the player is hitting a ceiling every time they jump. I really enjoyed coding the mechanic that would let the player pick up the kids. It was a great challenge that was very rewarding to complete
+
+Week 7 Homework: 
+
+The four kinds of prototypes are: role prototypes, look & feel Prototypes, implementation prototypes, and integration prototypes. Example 2 is a Look & Feel Prototype because because it is meant to convey how it would feel and look to the user. Example 10 is a role prototype because it is meant to fulfill a role as a symbol rather than in practical use. The pizza box can not be a computer so it is only meant to play the role of a computer
+
