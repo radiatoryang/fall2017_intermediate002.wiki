@@ -2,7 +2,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 
 ![](http://www.vlambeer.com/wp-content/uploads/2013/04/level3.gif)
 
-# WEEK 8 homework, due Oct 31 (Tues)
+# WEEK 8 homework, due Oct 31 (Tues)-
 
 ## DEVLOG 08: read ["What Do Prototypes Prototype?"](https://pdfs.semanticscholar.org/30bc/6125fab9d9b2d5854223aeea7900a218f149.pdf) by Apple, and respond in 50-100 words:
 - according to Apple, what are the 4 different kinds of prototypes?
@@ -33,6 +33,8 @@ Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||  https://github.com/
 Abby: https://abbya.itch.io/path-generator?secret=zxxNJgLWM3ExqyzqRivpW1Jf0o | https://github.com/Abby3456/nyu_vlambeerLab
 
 [martin](https://kariomart.itch.io/procgen?secret=KwzyMVCdo67KpNehLpMDzi7oE) & [nayeri](https://github.com/kariomart/nyu_vlambeerLab)
+
+Clair: https://rialc.itch.io/procedural-gen?secret=SgCj91NT3PvqXXSyO6VU0D4mzk8
 
 
            
