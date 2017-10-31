@@ -5,15 +5,13 @@ NUM : MONTH : DAY : YEAR
 07 : 10 : 3spooky5me : 17
 # **week 5**
 
-_according to Apple, what are the 4 different kinds of prototypes?_  
+_according to Apple, what are the 4 different kinds of prototypes?_      
 role, look and feel, implementation, and integration.
 
-_what type of prototype is example 2, and why?_
-
+_what type of prototype is example 2, and why?_   
 Example 2 is a _Look and Feel_ prototype for a 3D space planning application. It's _Look and Feel_ because its purpose was to "get feedback from users as quickly as possible as to whether the look and feel of the handle box interface was promising."
 
-_what type of prototype is example 10, and why?_
-
+_what type of prototype is example 10, and why?_   
 Example 10 is also a _Look and Feel_ prototype, just more than the other two examples because it's physical and more hands on.
 
 
