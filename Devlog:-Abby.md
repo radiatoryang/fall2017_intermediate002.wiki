@@ -1,5 +1,14 @@
 This is Abby's Devlog page.
 ---
+**Devlog 08**
+
+1. Role Prototypes, Look and Feel Prototype, Implementation Prototype, Integration Prototypes.
+
+2. Example 2 is a representation of a Look and Feel Prototype, which is more based around association and interaction. It looks like either a loveseat or a recliner in a 3D space, and that's something I can see.
+
+3. Example 10, I think, is an Implementation Prototype because it represents something else. It's supposed to be a computer, but it currently represented by a pizza box, so we understand what it is because of the nature of both.
+
+---
 **Devlog 06**
 
 1. The project is going fine. I'm reaching a point where I don't really know how to do what I need to finish.
