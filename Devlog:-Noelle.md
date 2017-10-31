@@ -1,6 +1,9 @@
 # Devlog for Intermediate Game Development
 This is the devlog for **Noelle Mazurek** for Intermediate Game Development, Fall 2017, section 02.  This log will be filled with the homework for class each week. Most of the time this will be updated regularly.  Other times it wont, but I'll try not to forget about it.
 
+##WEEK 9 HOMEWORK: What do prototypes prototype?
+According to our resource from Apple, there are four types of prototypes: role, look and feel, implementation, and integration. Each of these prototypes have different functions, so it is important to consider the type of prototype before evaluating its value.  Example 2 in the reading is a look and feel prototype, meaning what is the user's experience visually? This is often used in UX design.  Meanwhile, example 10 is also a look and feel prototype that answers the question, "what physical form should this computer best take?"
+
 ## WEEK 6 HOMEWORK: Midterm Milestone 3
 "Oh Hi Noelle how's your midterm going?" Oh everything is on fire, but that's okay.  A lot still isn't done, so I have a ton of work to do.  My favorite part has been... Honestly?  All of it?  But also none of it?  It's hard to explain, but I feel like a part of that confliction is the pleasure of Game Design overall.  My Trick or Treat script broke today.  That's good.  I don't know how to end my game.  I want to also make it more... interactive? There needs to be more agency, or it's literallly just a bad walking simulator, which is bad.  When we playtest, I'll be able to get feedback on the project's ideas and hopefully find some good solutions to my problems.
 
