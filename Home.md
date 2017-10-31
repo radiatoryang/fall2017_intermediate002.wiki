@@ -24,6 +24,8 @@ rachel: https://rg3112.itch.io/like-lucky-charms-but-just-the-charms | https://g
 Jack: https://creative-cauldron.itch.io/i-guess-its-a-farm |https://github.com/CreativeCauldron/nyu_vlambeerLab
 Sam G: https://sgg314.itch.io/procedural-level-builder https://github.com/sgg314/ProceduralLevelMaker.git
 
+Spencer: https://spencerpilarski.itch.io/fun-proc-gen   |||
+
 
            
          
