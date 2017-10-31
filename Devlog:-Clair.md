@@ -1,3 +1,7 @@
+# Homework 7
+
+There are 4 types of prototype: Role, implementation, look and feel, and integration. Example 2 is designed to show what the final version will look and feel like, and is therefore a look and feel prototype, as labeled. Example 10 is also a look and feel prototype, though admittedly much more on the feel side of things, demonstrating the weight and shape much more than the form.
+
 # Homework 6
 
 This project is going alright. I wish I could dedicate more time to it, so I could have a more complete level, the second type of obstacle, and use GL commands to draw lines instead of a texture.
