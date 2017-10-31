@@ -20,3 +20,6 @@ The first technical issue I found was rats not being destroyed when I wanted, wh
 
 # Week 6 Homework
 This project is going pretty well for me. I have the rats working the way I want to, and the trains come by and get rid of the rats at the end. My current problem is my trying to make the round system work, once the rats are gone I want a bit of time, then it loads a new scene, with more rats. It was so satisfying when the instantiation of the rats worked. I went from manually creating 11 rats, to making them all at once with a few lines of code.♥♥♥
+
+#Week 8 Homework
+The four different kinds of prototypes are role--testing the function, implementation--testing the mechanics and how it functions, look and feel--testing it's aesthetics and appeal, and the integration prototype that tests all three previously mentioned. Example 2 is a look and feel prototype because it tests its ease of use and how well it feels to use. Example 10 is also look and feel because it tests the comfort of carrying an extra object with a certain weight, size, and shape. They wanted to know it wouldn't mess with the user.
