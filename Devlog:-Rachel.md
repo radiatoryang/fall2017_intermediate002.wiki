@@ -24,3 +24,7 @@ I've changed my mind on a couple of the game mechanics as I've considered more a
 DEVLOG 06: MIDTERM MILESTONE THREE
 
 My game is going relatively well, creating a book case and being able to paint it in Substance Painter, then seeing a library full of them in Unity is oddly satisfying, just knowing that I made the whole thing with my own two human hands. In terms of difficulties, I'm at odds with myself over how difficult I want book-finding to be, currently I have six books to find but the player only needs to find three to win (they can find the rest if they're a completionist, maybe), which seems to emulate how it went in the real world library, but feels a bit cheap or discounted as a solution. Also, movements are a bit jittery but I don't really think I have a real way of fixing that.
+
+DEVLOG 07: PROTOTYPES
+
+The four prototypes discussed in the reading are: role, look and feel, implementation, and integration. Example 2 and 10 are both look and feel prototypes, though in different ways. Example 2 focuses on the user's interactions and overall experience, while Example 10 is a prototype that is physical and visual.
