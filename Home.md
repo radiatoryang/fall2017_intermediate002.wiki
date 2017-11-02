@@ -29,7 +29,7 @@ Class Slack: https://fall2017intermediate2.slack.com
 	3. in Unity, open your project, and save a blank scene with a unique name (e.g. "RobertTestScene")
 	4. in GitKraken, commit and push your change to your branch on GitHub
 - after you push your changes to GitHub, you need to ask for permission to send those changes into master (a pull request)
-	1. on GitHub, create a new Pull Request, that compares your branch -> master
+	1. on GitHub, click "Pull Requests" and create a new one -- then click on the link for your branch
 	2. give your PR a good description, what does it do?
 	3. politely ask your group members to check your Pull Request ("hey Frank, can you look at my PR? thanks")
 	4. your group member should look over the file changes and code changes, and then leave a comment ("looks good to me")
