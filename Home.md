@@ -1,5 +1,21 @@
 Class Slack: https://fall2017intermediate2.slack.com
 
+TO GET OTHER PEOPLE'S FILES / RESOLVE MERGE CONFLICTS:
+1. in GitKraken, right-click your remote ("origin" or "github"?) and click "Fetch [remote]"
+2. right-click on the remote master, and select "merge [remote]:master into local-[your-branch]" **(DO NOT CLICK "merge [your branch] into master")**
+3. resolve any merge conflicts **(DO NOT CLICK "MARK ALL RESOLVED")**
+    - in the GitKraken stage, click on the file conflict to "diff" it
+    - you can choose which version of the file to use: the one on your branch, or the one from master
+    - when you are done, click the button in the upper-right
+	
+TO SEND FILES TO EVERYONE ELSE:
+1. first, do steps 1-3 above (get master files, resolve merge conflicts) or else your PR might fail
+2. commit and push your branch
+3. go to github.com and submit a PR
+4. ask ppl to review your PR, and eventually approve it
+
+***
+
 # FINAL PROJECT: clone a game
 - this project is about studying a game and thinking about how it was made
 - you decide project scope; how much of the game to clone?
