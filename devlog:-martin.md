@@ -9,7 +9,7 @@ __how is this project going for you? are you feeling like you want more to do, o
 Nah, I'm feeling pretty good about this project. We seem to be on pace and it doesn't feel like it's too much work.
 
 __talk about one dev problem that happened, and how you solved it... some tricky code? a broken git thing? how to tune some values? etc__   
-There were some issues with the camera movement, so I got milan to fix it for me. Other than that, we ran into some git conflict issues but we worked together to resolve the merge conflicts and stuff.
+There were some issues with the camera following script, so I got you (💯) to fix it for me. Other than that, we ran into some git conflict issues but we worked together to resolve the merge conflicts and stuff.
 
 __have you done a code task? what was it? if not, what will it be?__   
 Yes, Clair, Spencer, and I have pretty evenly split up the coding work. Specifically, I worked on the player movement physics and the camera controller.
