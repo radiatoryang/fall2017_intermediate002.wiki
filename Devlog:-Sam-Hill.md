@@ -83,3 +83,13 @@ Example 2 is a prototype mostly used to determine the look and feel of the user 
 
 3. What type of prototype is example 10, and why?
 The pizza box prototype was used to gauge how the user would handle and carry the computer. The pizza box was weighted in order to study how and with what someone would carry the the box with. This was successful because it took very little time to implement and the data they got was very helpful. This prototype was focusing on literally only the feel of the weighted computer.
+
+Week 11:
+
+1. The project seems to be going well overall, but my unfamiliarity with Warcraft as well as my limited amount of time leaves me with little only minimal amounts of progress.
+
+2. The main problem I had was trying to do fetching. Since I wasn't familiar with how the other systems work, I couldn't successfully complete that task, so it was delegated to Spencer.
+
+3. I've only done code tasks so far. Everything having to do with the camera and figuring out basic movement.
+
+4. I haven't done any Maya task yet. 
