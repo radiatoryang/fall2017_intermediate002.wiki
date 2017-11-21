@@ -1,3 +1,6 @@
+Week 11:
+I think this project is going quite well so far, but we have a lot of work left to do. Between getting the rest of the models integrated into the game, fixing bugs, and turning the game into one cohesive unit, we have a lot ahead of us. I think so far that the workload has been manageable and we've worked well as a team which has prevented it from getting too hectic. We were encountering an issue with the player accidentally destroying enemies even though the sword wasn't drawn, so we isolated the issue and figured out where the problem was, and subsequently fixed it. I have done multiple code tasks including scripts for multiple enemies as well as random item drops. I have also done two 3D models: the old man who gives you the sword at the beginning of the game and one of the enemies.
+
 Week 8:
 According to Apple, the four different types of prototypes are: Role prototypes, look and feel prototypes, implementation prototypes, and integration prototypes. Example two is a look and feel prototype, and example ten is a look and feel prototype as well. While example two focuses on prototyping the look, example ten prototypes the feel of the object, trying to replicate the size and feel of a computer.
 
