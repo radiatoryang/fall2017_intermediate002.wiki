@@ -1,3 +1,7 @@
+DEVLOG 11: 
+this project is going well. working in a group is pretty nice when it comes to coding since problems get bounced around and fixed pretty easily (sometimes?). I was having a problem with the code for one of the enemies but was able to solve it by using some math. I've been doing code tasks. I made a few enemies and manager script. merging the code into one game seems like it's gonna be rough since everyone has a different coding style. going to do a maya task, not sure what though
+
+
 DEVLOG 01: "the door problem": 
 
  It seems like the main point of this article is to explain the details behind the different jobs in a larger company in the Game industry, as well as demonstrate the kind of questions and challenges a designer might face on a day to day basis. Going over his description of each job the one that looks the best is definitely the creative director because he/she is the one with the vision of what the game will look like at the end. The worst job is definitely Customer support because of how tedious and how much patience you would need to deal with consumers all day. But maybe there isn't such a big difference between these two jobs. I'm also not sure how much i understand the point of the CEO. Are they just a motivational speaker? Is the only role of a CEO to be a figure head or does the author just see it that way?
