@@ -3,7 +3,7 @@
 NUM : MONTH : DAY : YEAR
 ****************************************************************************************************************
 07 : 10 : 3spooky5me : 17
-# ** week ?¿**
+# week ?¿
 __how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?__   
 
 Nah, I'm feeling pretty good about this project. We seem to be on pace and it doesn't feel like it's too much work.
