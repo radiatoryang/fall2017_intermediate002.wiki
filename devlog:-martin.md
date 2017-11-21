@@ -14,7 +14,7 @@ There were some issues with the camera movement, so I got milan to fix it for me
 __have you done a code task? what was it? if not, what will it be?__   
 Yes, Clair, Spencer, and I have pretty evenly split up the coding work. Specifically, I worked on the player movement physics and the camera controller.
 
-__have you done a Maya task? what was it? if now, what will it be?__
+__have you done a Maya task? what was it? if now, what will it be?__   
 I'm working on a banana, but it had too many poly's and ended up being a 200mb filesize. So I'm in the progress of remaking it.
 
 # **week 8**
