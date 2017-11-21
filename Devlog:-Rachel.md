@@ -28,3 +28,7 @@ My game is going relatively well, creating a book case and being able to paint i
 DEVLOG 07: PROTOTYPES
 
 The four prototypes discussed in the reading are: role, look and feel, implementation, and integration. Example 2 and 10 are both look and feel prototypes, though in different ways. Example 2 focuses on the user's interactions and overall experience, while Example 10 is a prototype that is physical and visual.
+
+DEVLOG 08: FINAL PROGRESS
+The project is going relatively more, I feel like now that we've figured out how to do animation rigs and it's within the realm of something I can do, I'm feeling a big overwhelmed in terms of the amount of characters and animation I'll have to do, if only because from where I am at the moment, the difficulty curve is daunting. I had quite a few problems with the way the UV meshes were laid out on the characters models to the point where it became an absolute nightmare to paint in Substance Painter, so I imported them to Photoshop and more or less used SP as a guide for painting on the textures in PS. Also Gitkraken is an enigma but thankfully if feels like less of one every week.
+I primarily do Maya tasks by making the character models, and will continue to make them and rig them later. I coded in the unit stat manager but it's a very simply piece of code so I may be doing more in the future.
