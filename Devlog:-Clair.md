@@ -1,3 +1,7 @@
+# MarioKart Remake Devlog
+
+I could handle more of this project. I think I could have gotten away with coding this whole thing in theory, but having other people makes things a lot easier. Figuring out the Total distance formula was difficult but fun. I’ve done all of my tasks, coding lots of things but mostly the race manager, and modeling a tree!
+
 # Homework 7
 
 There are 4 types of prototype: Role, implementation, look and feel, and integration. Example 2 is designed to show what the final version will look and feel like, and is therefore a look and feel prototype, as labeled. Example 10 is also a look and feel prototype, though admittedly much more on the feel side of things, demonstrating the weight and shape much more than the form.
