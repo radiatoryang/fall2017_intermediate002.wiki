@@ -86,9 +86,9 @@ The pizza box prototype was used to gauge how the user would handle and carry th
 
 Week 11:
 
-1. The project seems to be going well overall, but my unfamiliarity with Warcraft as well as my limited amount of time leaves me with little only minimal amounts of progress.
+1. The project seems to be going well overall, but my unfamiliarity with Warcraft as well as my limited amount of time leaves me with only minimal amounts of progress on my own tasks.
 
-2. The main problem I had was trying to do fetching. Since I wasn't familiar with how the other systems work, I couldn't successfully complete that task, so it was delegated to Spencer.
+2. The main problem I had was trying to do fetching. Since I wasn't familiar with how the other systems work in our code worked, I couldn't successfully complete that task, so it was delegated to Spencer.
 
 3. I've only done code tasks so far. Everything having to do with the camera and figuring out basic movement.
 
