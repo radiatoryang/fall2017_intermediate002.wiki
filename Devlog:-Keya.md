@@ -1,3 +1,13 @@
+### HW 11
+The amount of work I am doing is a manageable amount. It felt like I wasn't doing enough for the project because Jack and Noelle did *a lot* of work in the first week or two. I did all the work that we agreed on as a group should be done, but they did extra (bonus points for them). I am ok continuing doing the work that is assigned to me, I think we actually divide things up fairly well. Jack and Noelle both got slightly lighter work loads this week because they deserve it.
+
+I had trouble with Gitkraken actually. I kept merging/pulling/pushing to the wrong branches? Or something like that. I have finally fixed it after working through it with my group. I was merging into my own branch, not into master.
+
+My code tasks so far were coding the camera movement and Mario star rotation.
+
+My maya tasks so far were creating a Bobomb and star model and texturing the models
+
+
 ### HW 8
 The four kinds of prototypes are: Role prototypes, model prototypes, implementation prototypes and integration prototypes.
 
