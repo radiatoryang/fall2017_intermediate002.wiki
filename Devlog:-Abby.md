@@ -1,5 +1,16 @@
 This is Abby's Devlog page.
 ---
+**Devlog 11**
+
+1. I simultaneously feel like I need to do more and overwhelmed, and this is because I'm not a particularly useful programming, artist, or composer. All my skills are based in writing and storytelling and that's very hard to apply to something premade.
+
+2. I keep forgetting how gitkraken works every time I open it. Does that count?
+
+3. I coded a basic recourse system.
+
+4. I've made the Gold Mine and Trees, and I'm working on the Pig Farm, Barracks, Hall, and Lumber Mill.
+
+---
 **Devlog 08**
 
 1. Role Prototypes, Look and Feel Prototype, Implementation Prototype, Integration Prototypes.
