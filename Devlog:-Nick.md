@@ -2,6 +2,11 @@ This is Nick's devlog, where you can learn about all the cool stuff he's working
 
 
 
+Week 11 - 
+So far the project is going fairly well. I feel as though we have an ample amount of work to handle. One dev problem we had so far was that the scripts weren't communicating with each other since they were all created in individual scenes and when they were put together in the main scene they didn't work well together and needed to be tuned. I have done a lot of coding tasks so far. I set up the GameManager and tuned all of the movement scripts so they worked in similar ways and were more cohesive since before each object had very unique movement code for it. So far I have started modeling 3D Link. It is not completed yet, but will hopefully be by next week and will have frames for animation.
+
+
+
 Week 8 - Apple
 The 4 types of prototypes according to Apple are role, implementation, look-and-feel and integration. The second example is a look-and-feel prototype for a 3D space planning application. It's look-and-feel because its purpose was to "get feedback from users as quickly as possible as to whether the look and feel of the handle box interface was promising." The tenth example is also a look-and-feel prototype, just more than the other two examples because it's physical and more hands on.
 
