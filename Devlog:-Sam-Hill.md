@@ -92,4 +92,4 @@ Week 11:
 
 3. I've only done code tasks so far. Everything having to do with the camera and figuring out basic movement.
 
-4. I haven't done any Maya task yet. 
+4. I haven't done any Maya task yet. I do not know what the task will be. 
