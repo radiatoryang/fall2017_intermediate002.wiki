@@ -61,3 +61,14 @@ a) The four kinds of prototypes are Role Prototypes, Look & Feel Prototypes, Imp
 b) Example 2 is a Look & Feel Prototype, as stated beneath the image, because it is merely meant to convey how the last result (a space-planning application) would feel like to use, and how it would look to the user.
 
 c) Example 10 is a Role Prototype, as it is meant to simply fill the role of whatever he was going to actually use it for (as a personal, portable computer). The pizza box was just weighted, unfunctional cardboard, so naturally it couldn't be much else.
+
+***
+11/21
+
+* The Project is going well, we're really ahead of schedule. I never really feel overwhelmed, but at the same rate, I'm not sure about how I'll feel when we get to coding.
+
+* One major problem I had was the terrain that Mario Raceway is made of. It's hard to make it rise and fall properly, and make it look both natural and low poly.
+
+* I have not done any code yet, but I'll be handling the lap times. Not a bad job, really.
+
+* I've modeled *everything* so far. Karts, the map, items, yeah. The whole shebang.
