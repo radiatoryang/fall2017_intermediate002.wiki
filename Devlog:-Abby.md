@@ -6,7 +6,7 @@ This is Abby's Devlog page.
 
 2. I keep forgetting how gitkraken works every time I open it. Does that count?
 
-3. I coded a basic recourse system.
+3. I coded a basic resource system.
 
 4. I've made the Gold Mine and Trees, and I'm working on the Pig Farm, Barracks, Hall, and Lumber Mill.
 
