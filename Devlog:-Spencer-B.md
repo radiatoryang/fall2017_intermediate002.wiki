@@ -12,3 +12,7 @@ Currently, objects get caught on the player when you try to throw them. At rando
 
 Devlog 006:
 This project is progressing slowly. I have definitely been underestimating how much work I will need to really get this game to be enjoyable and polished. The game looks ugly and it's unclear what the goal is. It doesn't feel like there is a lot to do. There is no instruction for the player. I really need to finish writing the timer. SO it's not going great. I really need to put in a lot more work this week.
+
+
+Devlog 011:
+This project is going very well now that the basic systems are implemented. It's much easier for me to do work on items now. I was able to implement bananas, banana trios, green shells, and green shell trios this week. There are a lot left to do, but I'm well on my way and it should be pretty smooth from here on out. Working on items is very rewarding because they add so much to the game. I was having trouble getting the shells to orbit the player and launch without hitting eachother but once I got it to work it was a huge win. In Maya, I made a pipe for the map, the item cube, and a mushroom tree for the map.
