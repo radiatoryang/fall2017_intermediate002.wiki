@@ -26,3 +26,6 @@ Week 7 Homework:
 
 The four kinds of prototypes are: role prototypes, look & feel Prototypes, implementation prototypes, and integration prototypes. Example 2 is a Look & Feel Prototype because because it is meant to convey how it would feel and look to the user. Example 10 is a role prototype because it is meant to fulfill a role as a symbol rather than in practical use. The pizza box can not be a computer so it is only meant to play the role of a computer
 
+Final Devlog 1:
+
+I feel like this project is going pretty well. I am having a fun time with designing and programming the game. I am doing a lot of work for it and liking every bit of it. The only issue I see is that there are a couple of aspects of the game that I genuinely have not idea how to solve. Other than that I think we are on schedule. One of the largest problems we had was getting the camera to make the game look the way we wanted it to look. We eventually messed around with the camera settings until we found the orthographic option. That made it look exactly like an RTS is supposed to look. I have done a lot of code tasks. I did the UI coding, the unit selection coding, the resource loop code, the unit/building creation code, and the building placement code. I have also done a maya task. I created the wireframes that show up when you click on a unit.
