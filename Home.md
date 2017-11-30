@@ -25,6 +25,17 @@ TO SEND FILES TO EVERYONE ELSE:
 
 ***
 
+## WEEK 13 HOMEWORK, due Dec 5
+### iterate on project
+- we have 2 weeks of class left in the semester!
+- does it work on WebGL? you must turn-in this project as a WebGL game btw
+### prepare for playtest on Dec 5
+### be advised: on Week 15, we only have class on Thursday (Dec 14)
+
+***
+
+***
+
 ## WEEK 12 HOMEWORK, due Nov 28
 ### update your group's task boards (move completed tasks to "Done" column, add new tasks to Backlog, move tasks from Backlog to TODO, etc)
 ### continue iterating on your project! be ready to playtest next week (November 28)
