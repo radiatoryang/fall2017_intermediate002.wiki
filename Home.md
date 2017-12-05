@@ -23,6 +23,10 @@ TO SEND FILES TO EVERYONE ELSE:
 - all games must use primarily 3D assets; if it was a 2D game, adapt it into a 2.5D game
 - each group member must CODE+IMPLEMENT at least 1 "system" and MODEL+TEXTURE at least 1 asset
 
+### FINAL DELIVERABLE due Dec 18
+- an itch.io game page with a WebGL embed, at least 3 screenshots
+- 
+
 ***
 
 ## WEEK 14 HOMEWORK, due Dec 14
