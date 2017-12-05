@@ -33,6 +33,7 @@ TO SEND FILES TO EVERYONE ELSE:
 - no class on Dec 12 (Tuesday runs on a Monday schedule)
 - last class meeting / in-class playtest on Dec 14
 - remember: every group member must code+implement 1 "system" and model+texture at least 1 3D asset
+- remember: this has to run in WebGL, please do a test build in WebGL
 
 ***
 
