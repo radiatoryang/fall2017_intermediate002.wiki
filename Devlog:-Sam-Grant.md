@@ -72,3 +72,11 @@ c) Example 10 is a Role Prototype, as it is meant to simply fill the role of wha
 * I have not done any code yet, but I'll be handling the lap times. Not a bad job, really.
 
 * I've modeled *everything* so far. Karts, the map, items, yeah. The whole shebang.
+
+***
+
+12/17
+
+**Post-Mortem**
+
+If you ask me, the project went wonderfully from beginning to end. We all had a good idea on the general scope (Two characters, One map, and most of the items), which we stuck to pretty easily. I will admit, we did meet a couple of bumps that we didn't expect, like the fact that Lakitu wasn't in our version because modelling him, his signs, and animating it all was a bit out of scope for us. However, my other contributions in the form of *almost every model in the game* worked just fine. The map is a bit buggy, though, and everything I do in Maya seems to fail to make it any better. Ah well. The single piece of coding that I contributed on the other hand served to be quite a challenge, as I'm sure Milan can attest. I just don't have a knack to it like Clair or Spencer does. Still, I was very proud of the way the Kart models turned out, along with the textures. The map and the coding could have gone better though.
