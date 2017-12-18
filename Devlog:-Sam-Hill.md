@@ -92,4 +92,18 @@ Week 11:
 
 3. I've only done code tasks so far. Everything having to do with the camera and figuring out basic movement.
 
-4. I haven't done any Maya task yet. I do not know what the task will be. 
+4. I haven't done any Maya task yet. I do not know what the task will be.
+
+Week 15:
+
+a) Describe the project concept and its scope.
+For our final we set out to recreate Warcraft 2's Orc Campaign Mission II - Raid at Hillsbrad. This level was chosen for its relative simplicity, but also enough substantial content.
+
+b) Describe your contributions to the project.
+My primary contribution was the combat and unit stats system but I also helped with camera movement, basic unit movement, and I modeled a rock.
+
+c) 2 things that went right and why.
+The first assignment I had was to learn how our unit movement would work, which was a fairly smooth and effective process using NavMeshes. Once we researched how exactly the combat worked in Warcraft 2, figuring out how to implement stats and combat took a while but turned out well. The enemy AI turned out to cause a couple problems with movement later down the line and I wasn't able to fix it in the way I was intending, but I settled for a unfavorable, but still better, work-around. I wasn't (and still am not) very familiar with Warcraft or any RTS game, so being able to hone in and focus on a couple of systems of the game enabled me to work my best.
+
+d) 2 things that went wrong / what could be improved, and why.
+One of my earlier assignments was to begin on the resource gathering loop for peons, but I was unable to do so because I wasn't familiar with the greater systems of the game and how we were recreating them. Even after trying to read through our code, I couldn't really grasp how everything was working or how I should begin implementing it so Spencer picked up on that task as I moved onto another. The other task that I was unable to do was trying incorporate movement with the mini-map, however that task was deemed too complex and not worth the time.
