@@ -94,7 +94,7 @@ Week 11:
 
 4. I haven't done any Maya task yet. I do not know what the task will be.
 
-Week 15:
+Week 15: Project Post-mortem
 
 a) Describe the project concept and its scope.
 
