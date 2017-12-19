@@ -40,6 +40,8 @@ Devlog: Spencer Pilarski: https://github.com/radiatoryang/fall2017_intermediate0
 Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 [martin](https://github.com/radiatoryang/fall2017_intermediate002/wiki/devlog:-martin)
 
+Devlog: Abby Austin: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Abby
+
 ***
 
 ## WEEK 14 HOMEWORK, due Dec 14
