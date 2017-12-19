@@ -1,4 +1,4 @@
-#Post Mortem
+# Post Mortem
 
 For our project, we decided to try and remake Mario Circuit from Super Mario 64. We set a pretty clear scope: 2 characters with the same stats, just the one track, as close to the original physics as time allowed, as many items as time allowed. 
 
