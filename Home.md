@@ -27,7 +27,7 @@ TO SEND FILES TO EVERYONE ELSE:
 - an itch.io game page with a WebGL embed, 3+ screenshots, and Windows + OSX standalone builds (in .ZIP files)
 - devlog 15: at the end of the project, each group member must individually write a 300 word ["project post-mortem"](https://www.gamasutra.com/features/postmortem/)... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
 
-OG-Zelda Crew: https://gaynor.itch.io/zelda (for pc build go here: https://jht301.itch.io/og-zelda-clone)
+OG-Zelda Crew: https://gaynor.itch.io/zelda
 Warcraft II but with 5X the Microtransactions: https://spencerpilarski.itch.io/warcraft-the-second
 Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 
