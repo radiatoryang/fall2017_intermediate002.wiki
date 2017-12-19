@@ -8,7 +8,7 @@ For this project we decided to clone Mariokart64 as close as we could with Unity
 b) _describe your contributions to the project_  
 I think generally speaking I mostly jumped around and did a bunch of stuff because Clair was much better suited to be the main programmer, and Sam/Spencer were much better at modeling / texturing than I was, so I kinda just tried to fill in where I could. I wrote the originally physics movement system, and did a bunch of miscellaneous systems like audio (which we never really ended up using, whoops) or just walking people through how to do certain things whether it be code or other problems. For the project requirement, I modeled and textured a banana, which was fucking difficult and took me several days.
 
-c) _ 2 things that went right and why_
+c) _2 things that went right and why_
 Overall, I'm really happy with where the game ended up. I think we're pretty close to the Mariokart physics, even though we were working with a significantly more capable engine...which is kind of funny to think about.  
 Another thing that went right was how the work was split up. To me, it felt like everyone did their stuff they were good at, but also stuff they weren't so good at and learned a bunch.
 
