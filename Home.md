@@ -33,7 +33,10 @@ Warcraft II but with 5x the Microtransactions: https://spencerpilarski.itch.io/w
 
 KarioMart 64: https://rialc.itch.io/kariomart64?secret=LuHHt6dlXecRQaOX4WDD9kwRXOM
 
+
+
 Devlog: Spencer Pilarski: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Spencer-P
+
 Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 [martin](https://github.com/radiatoryang/fall2017_intermediate002/wiki/devlog:-martin)
 
