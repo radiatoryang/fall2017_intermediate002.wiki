@@ -28,7 +28,7 @@ TO SEND FILES TO EVERYONE ELSE:
 - devlog 15: at the end of the project, each group member must individually write a 300 word ["project post-mortem"](https://www.gamasutra.com/features/postmortem/)... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why
 
 OG-Zelda Crew: https://jht301.itch.io/og-zelda-clone
-
+Warcraft II but with 5X the Microtransactions: https://spencerpilarski.itch.io/warcraft-the-second
 Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 
 ***
