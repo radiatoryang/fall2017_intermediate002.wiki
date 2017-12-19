@@ -1,5 +1,9 @@
 This is Nick's devlog, where you can learn about all the cool stuff he's working on and throw some compliments, suggestions or critiques his way. 
 
+
+***
+
+
 FINAL - 12.18 week(?)
 _At the end of the project, each group member must individually write a 300 word "project post-mortem"... (a) describe the project concept and its scope, (b) describe your contributions to the project, (c) 2 things that went right and why, (d) 2 things that went wrong / what could be improved, and why?_
 Our group set out to recreate the overworld from The Legend of Zelda (NES) with a stretch goal of completing the first dungeon as well. Each of us took part in the various development stages, from modeling to animating to coding to assembling things together in Unity. 
