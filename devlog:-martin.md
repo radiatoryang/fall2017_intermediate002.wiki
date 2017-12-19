@@ -2,6 +2,29 @@
 
 NUM : MONTH : DAY : YEAR
 ****************************************************************************************************************
+a) _describe the project concept and its scope_  
+For this project we decided to clone Mariokart64 as close as we could with Unity. We were a group of 4 people, so we were able to get most of it pretty close to Mariokart but we left out certain things that we felt like weren't as important in the learning / cloning process.
+
+b) _describe your contributions to the project_  
+I think generally speaking I mostly jumped around and did a bunch of stuff because Clair was much better suited to be the main programmer, and Sam/Spencer were much better at modeling / texturing than I was, so I kinda just tried to fill in where I could. I wrote the originally physics movement system, and did a bunch of miscellaneous systems like audio (which we never really ended up using, whoops) or just walking people through how to do certain things whether it be code or other problems. For the project requirement, I modeled and textured a banana, which was fucking difficult and took me several days.
+
+c) _ 2 things that went right and why_
+Overall, I'm really happy with where the game ended up. I think we're pretty close to the Mariokart physics, even though we were working with a significantly more capable engine...which is kind of funny to think about.  
+Another thing that went right was how the work was split up. To me, it felt like everyone did their stuff they were good at, but also stuff they weren't so good at and learned a bunch.
+
+d) _2 things that went wrong / what could be improved, and why_  
+Well, we definitely had a bunch of problems with git, mostly because we were all working in the same scene but also because not everyone really had the same workflow so it was janky at times. Regardless, I'm glad I went through it because I learned a ton about merge conflicts and how to fix them (thanks clair). Another thing that I felt like could have been improved was ability to pick out whats important / necessary and when to know when we should stop working on a feature because it's 'close enough'. Shipping a game is a hard thing so at some point you just have to say fuck it and accept that it's not perfect.  
+
+thanks for the awesome class robert + milan  
+
+M
+
+
+
+
+
+
+****************************************************************************************************************
 07 : 10 : 3spooky5me : 17
 # week ?¿
 __how is this project going for you? are you feeling like you want more to do, or do you feel overwhelmed?__   
