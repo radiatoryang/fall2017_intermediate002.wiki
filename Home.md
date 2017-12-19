@@ -29,10 +29,11 @@ TO SEND FILES TO EVERYONE ELSE:
 
 OG-Zelda Crew: https://gaynor.itch.io/zelda
 
-Warcraft II but with 5X the Microtransactions: https://spencerpilarski.itch.io/warcraft-the-second
+Warcraft II but with 5x the Microtransactions: https://spencerpilarski.itch.io/warcraft-the-second
 
 KarioMart 64: https://rialc.itch.io/kariomart64?secret=LuHHt6dlXecRQaOX4WDD9kwRXOM
 
+Devlog: Spencer Pilarski: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Spencer-P
 Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Sam-Grant
 [martin](https://github.com/radiatoryang/fall2017_intermediate002/wiki/devlog:-martin)
 
