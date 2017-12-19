@@ -1,3 +1,10 @@
+Final DEVLOG: 
+This project was a group project assigned for the class Intermediate Game Development. The assignment was to choose an existing game and clone it in Unity. Each student was tasked with doing at least one Maya thing and one code thing. I stuck heavily to the code side of the project. I scripted the spider and digger enemies as well as the game manager script. I modeled the digger as well and painted it. Our project went very smoothly, or as smooth as we could have hoped. Our coordination was fantastic and we communicated perfectly. We also scoped really well. 
+We sectioned off a moderately sized portion of the map and it ended up being perfect. I think the worst part was the last minute bugs that we had. Some of the enemies stopped working properly right as we put it all together and it didn't help that nicks computer would show only FBX files. Overall great assignment. 
+
+
+
+
 DEVLOG 11: 
 this project is going well. working in a group is pretty nice when it comes to coding since problems get bounced around and fixed pretty easily (sometimes?). I was having a problem with the code for one of the enemies but was able to solve it by using some math. I've been doing code tasks. I made a few enemies and manager script. merging the code into one game seems like it's gonna be rough since everyone has a different coding style. going to do a maya task, not sure what though
 
