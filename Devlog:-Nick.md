@@ -6,6 +6,7 @@ This is Nick's devlog, where you can learn about all the cool stuff he's working
 
 FINAL - Post Mortem _12.18_
 
+Our group set out to recreate the overworld from The Legend of Zelda (NES) with a stretch goal of completing the first dungeon as well. Each of us took part in the various development stages, from modeling to animating to coding to assembling things together in Unity.
 
 At first a lot of what I focused on was greyboxing the overworld so we had an idea of where everything would go in the gameworld. After that we assigned a few enemies to each team member to complete entirely, from coding the basic movement to modeling/painting and animating. I took on gyarados, our name for the water dragon that shoots bullets at the player from inside the water. After that I modeled, painted and animated Link. At this point I helped set up the GameManager so it would spawn enemies only in the zone the player was currently in. I helped with debugging the enemy movements and trying to make all of our scripts work together in the same scene (since most of them were designed in separate test scenes). Towards the end of the project I helped get together the background music and sound effects for our game, implement some juice (sword explosion and enemy death explosion), painted some of the models other people had greyboxed and put together the boss scene at the end. 
 
