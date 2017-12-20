@@ -42,6 +42,8 @@ Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki
 
 Devlog: Abby Austin: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Abby
 
+Bevlog: Rachel Geng: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Rachel
+
 ***
 
 ## WEEK 14 HOMEWORK, due Dec 14
