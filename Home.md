@@ -42,7 +42,7 @@ Devlog: Sam Grant: https://github.com/radiatoryang/fall2017_intermediate002/wiki
 
 Devlog: Abby Austin: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Abby
 
-Bevlog: Rachel Geng: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Rachel
+Devlog: Rachel Geng: https://github.com/radiatoryang/fall2017_intermediate002/wiki/Devlog:-Rachel
 
 ***
 
